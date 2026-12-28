@@ -541,28 +541,35 @@
     if (node) node.setAttribute('content', content);
   }
 
-  function applyLang(lang) {
+  function applyLang(lang, options = {}) {
+    const { persist = true, rewrite = true } = options;
     currentLang = lang === 'ru' ? 'ru' : 'en';
     htmlEl.lang = currentLang;
     htmlEl.setAttribute('data-lang', currentLang);
-    try { localStorage.setItem(LANG_KEY, currentLang); } catch (error) { /* storage unavailable */ }
+    if (persist) {
+      try { localStorage.setItem(LANG_KEY, currentLang); } catch (error) { /* storage unavailable */ }
+    }
 
     const dict = translations[currentLang] || {};
 
-    $$('[data-i18n]').forEach((el) => {
-      const value = dict[el.getAttribute('data-i18n')];
-      if (value !== undefined) el.innerHTML = value;
-    });
+    // On first load the markup is already English, so rewriting every
+    // translated node would be wasted DOM work (and would restart animations).
+    if (rewrite) {
+      $$('[data-i18n]').forEach((el) => {
+        const value = dict[el.getAttribute('data-i18n')];
+        if (value !== undefined) el.innerHTML = value;
+      });
 
-    $$('[data-i18n-placeholder]').forEach((el) => {
-      const value = dict[el.getAttribute('data-i18n-placeholder')];
-      if (value !== undefined) el.setAttribute('placeholder', value);
-    });
+      $$('[data-i18n-placeholder]').forEach((el) => {
+        const value = dict[el.getAttribute('data-i18n-placeholder')];
+        if (value !== undefined) el.setAttribute('placeholder', value);
+      });
 
-    $$('[data-i18n-aria]').forEach((el) => {
-      const value = dict[el.getAttribute('data-i18n-aria')];
-      if (value !== undefined) el.setAttribute('aria-label', value);
-    });
+      $$('[data-i18n-aria]').forEach((el) => {
+        const value = dict[el.getAttribute('data-i18n-aria')];
+        if (value !== undefined) el.setAttribute('aria-label', value);
+      });
+    }
 
     const titleKey = PAGE === 'projects' ? 'case.meta.title' : 'meta.title';
     const descKey = PAGE === 'projects' ? 'case.meta.desc' : 'meta.desc';
@@ -652,7 +659,9 @@
     const updateHeader = () => {
       header.classList.toggle('scrolled', window.scrollY > 40);
     };
-    updateHeader();
+    // Deferred so the first scroll-position read never forces a layout
+    // while the document is still being parsed and styled.
+    window.requestAnimationFrame(updateHeader);
     window.addEventListener('scroll', () => {
       if (ticking) return;
       ticking = true;
@@ -669,11 +678,11 @@
       setTheme(event.newValue, false);
     }
     if (event.key === LANG_KEY && (event.newValue === 'en' || event.newValue === 'ru') && event.newValue !== currentLang) {
-      applyLang(event.newValue);
+      applyLang(event.newValue, { persist: false });
     }
   });
 
   // ---------- Init ----------
   updateThemeUI();
-  applyLang(currentLang);
+  applyLang(currentLang, { persist: false, rewrite: currentLang !== 'en' });
 })();

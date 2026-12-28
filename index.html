@@ -43,8 +43,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=12">
-  <script src="app.js?v=12" defer></script>
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="app.js?v=13" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
@@ -177,8 +177,9 @@
           <a class="button button-primary" href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.telegram">Talk on Telegram</span><span aria-hidden="true">↗</span></a>
         </div>
         <div class="contact-details">
-          <form class="contact-form" action="mailto:titanik11990@gmail.com" method="post" enctype="text/plain" data-endpoint="">
+          <form class="contact-form" data-endpoint="">
             <span class="contact-label" data-i18n="contact.form.label">Send a message</span>
+            <noscript><p class="form-status is-info">JavaScript is disabled, so the form cannot open your mail app. Please write directly to <a href="mailto:titanik11990@gmail.com">titanik11990@gmail.com</a> or on <a href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer">Telegram</a>.</p></noscript>
             <label class="form-field" for="cf-name">
               <span data-i18n="contact.form.name">Your name</span>
               <input id="cf-name" type="text" name="name" autocomplete="name" placeholder="Your name" required data-i18n-placeholder="contact.form.name.ph">
