@@ -327,7 +327,8 @@ const copyButton = document.querySelector('.copy-email');
 const toast = document.querySelector('.toast');
 let toastTimeout;
 
-copyButton.addEventListener('click', async () => {
+if (copyButton) {
+  copyButton.addEventListener('click', async () => {
   let messageKey = currentLang === 'ru'
     ? 'Email скопирован. Давайте начнём разговор.'
     : 'Email copied. Let’s start a conversation.';
@@ -344,7 +345,8 @@ copyButton.addEventListener('click', async () => {
   toast.classList.add('is-visible');
   window.clearTimeout(toastTimeout);
   toastTimeout = window.setTimeout(() => toast.classList.remove('is-visible'), 4500);
-});
+  });
+}
 
 // ---------- Reveal animations ----------
 if ('IntersectionObserver' in window) {
