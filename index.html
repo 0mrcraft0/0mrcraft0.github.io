@@ -43,8 +43,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=13">
-  <script src="app.js?v=13" defer></script>
+  <link rel="stylesheet" href="styles.css?v=14">
+  <script src="app.js?v=14" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
@@ -174,12 +174,18 @@
           <p class="availability"><span></span><span data-i18n="contact.availability">Let’s make something worth exploring</span></p>
           <h2 id="contact-title" data-i18n="contact.title">Your next idea.<br>Our next conversation.</h2>
           <p data-i18n="contact.desc">A new website, a better interface, or something that doesn’t quite have a name yet. I’d love to hear it.</p>
-          <a class="button button-primary" href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.telegram">Talk on Telegram</span><span aria-hidden="true">↗</span></a>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.telegram">Talk on Telegram</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://t.me/Anonroll_bot?start=1500866593" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.anonymous">Message anonymously</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="contact-anon-note" data-i18n="contact.anonymous.note">Prefer to stay anonymous? The bot passes your message to me — no name or email needed.</p>
         </div>
         <div class="contact-details">
-          <form class="contact-form" data-endpoint="">
+          <form class="contact-form" data-endpoint="https://formspree.io/f/mpprbwpo">
             <span class="contact-label" data-i18n="contact.form.label">Send a message</span>
-            <noscript><p class="form-status is-info">JavaScript is disabled, so the form cannot open your mail app. Please write directly to <a href="mailto:titanik11990@gmail.com">titanik11990@gmail.com</a> or on <a href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer">Telegram</a>.</p></noscript>
+            <noscript><p class="form-status is-info">JavaScript is disabled, so the form cannot be sent from this page. Please write directly to <a href="mailto:titanik11990@gmail.com">titanik11990@gmail.com</a>, on <a href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer">Telegram</a>, or anonymously via <a href="https://t.me/Anonroll_bot?start=1500866593" target="_blank" rel="noopener noreferrer">the bot</a>.</p></noscript>
+            <input type="hidden" name="_subject" value="New inquiry from 0mrcraft0.github.io">
+            <input class="form-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
             <label class="form-field" for="cf-name">
               <span data-i18n="contact.form.name">Your name</span>
               <input id="cf-name" type="text" name="name" autocomplete="name" placeholder="Your name" required data-i18n-placeholder="contact.form.name.ph">
@@ -193,14 +199,14 @@
               <textarea id="cf-message" name="message" rows="4" placeholder="Tell me about your project…" required data-i18n-placeholder="contact.form.message.ph"></textarea>
             </label>
             <button class="button button-primary form-submit" type="submit"><span class="button-label" data-i18n="contact.form.send">Send message</span><span aria-hidden="true">↗</span></button>
-            <p class="form-note" data-i18n="contact.form.note">Nothing is stored on this site. The button opens your mail app with the message ready to send.</p>
+            <p class="form-note" data-i18n="contact.form.noteRemote">Messages are sent through Formspree and go straight to my inbox — nothing is stored on this site.</p>
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
           <span class="contact-label" data-i18n="contact.email.direct">Or write directly:</span>
           <a class="email-link" href="mailto:titanik11990@gmail.com" data-i18n="contact.email.address">titanik11990@gmail.com</a>
           <button class="copy-email" type="button"><span data-i18n="contact.email.copy">Copy email</span><span aria-hidden="true">⧉</span></button>
           <div class="contact-rule"></div>
-          <p data-i18n="contact.note">Prefer a direct line? Email and Telegram reach me without any middlemen.</p>
+          <p data-i18n="contact.note">Prefer a direct line? Email and Telegram reach me without any middlemen — or stay anonymous via the bot.</p>
           <div class="social-links"><a href="https://github.com/0mrcraft0" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://x.com/titanik11990" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://www.instagram.com/makim_55908/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
         </div>
       </div>

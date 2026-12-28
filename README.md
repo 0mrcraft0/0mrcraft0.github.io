@@ -32,10 +32,10 @@ Project covers are illustrative compositions, not screenshots. Each project link
 
 The form is honest by design — it never claims a message was sent unless it really was.
 
-- **Default mode (no third-party account required)**: the form has no backend. After client-side validation it opens the visitor's mail app with a prefilled message to `titanik11990@gmail.com` and shows an explanatory notice with direct email and Telegram links. Nothing is stored or sent by the site itself.
-- **Remote mode (optional)**: set the `data-endpoint` attribute on the `.contact-form` element in `index.html` to a real `https://` form endpoint (for example, a Formspree form URL like `https://formspree.io/f/your-id`). In that case the form submits via `fetch` with `Accept: application/json`, shows a success notice only when the endpoint responds with a successful HTTP status, and shows an error notice with direct contacts otherwise. The note under the button switches to "Messages are delivered securely through Formspree." automatically.
+- **Remote mode (current setup)**: the form's `data-endpoint` in `index.html` points to the Formspree form `https://formspree.io/f/mpprbwpo`. After client-side validation the form submits via `fetch` with `Accept: application/json`, shows a success notice only when the endpoint responds with a successful HTTP status, and shows an error notice with direct contacts (email, Telegram, anonymous bot) otherwise. The submission includes a hidden `_subject` line and a hidden `_gotcha` honeypot field for spam protection. The note under the button reads "Messages are sent through Formspree and go straight to my inbox — nothing is stored on this site."
+- **Fallback mode**: if `data-endpoint` is empty or not a real `https://` URL, the form opens the visitor's mail app with a prefilled message to `titanik11990@gmail.com` and shows an explanatory notice. Nothing is stored or sent by the site itself in that mode.
 
-Telegram and email links are always available as direct contact channels. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
+Direct contact channels are always available: email, Telegram (`https://t.me/choto_schemto0`), and an anonymous option through the Telegram bot (`https://t.me/Anonroll_bot?start=1500866593`) as a "Message anonymously" button in the contact section. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
 
 ## Accessibility
 

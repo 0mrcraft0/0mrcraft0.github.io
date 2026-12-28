@@ -6,6 +6,7 @@
   const htmlEl = document.documentElement;
   const EMAIL = 'titanik11990@gmail.com';
   const TELEGRAM_URL = 'https://t.me/choto_schemto0';
+  const ANON_BOT_URL = 'https://t.me/Anonroll_bot?start=1500866593';
 
   // ---------- Translations ----------
   const translations = {
@@ -106,6 +107,8 @@
       'contact.title': 'Your next idea.<br>Our next conversation.',
       'contact.desc': 'A new website, a better interface, or something that doesn’t quite have a name yet. I’d love to hear it.',
       'contact.telegram': 'Talk on Telegram',
+      'contact.anonymous': 'Message anonymously',
+      'contact.anonymous.note': 'Prefer to stay anonymous? The bot passes your message to me — no name or email needed.',
       'contact.form.label': 'Send a message',
       'contact.form.name': 'Your name',
       'contact.form.email': 'Your email',
@@ -117,18 +120,18 @@
       'contact.form.sending': 'Sending…',
       'contact.form.sendingStatus': 'Sending your message…',
       'contact.form.note': 'Nothing is stored on this site. The button opens your mail app with the message ready to send.',
-      'contact.form.noteRemote': 'Messages are delivered securely through Formspree.',
+      'contact.form.noteRemote': 'Messages are sent through Formspree and go straight to my inbox — nothing is stored on this site.',
       'contact.form.required': 'Please fill in all fields.',
       'contact.form.invalidEmail': 'Please enter a valid email address.',
       'contact.form.mailto': `Your mail app should open with the message ready to send. If nothing happens, write to <a href="mailto:${EMAIL}">${EMAIL}</a> or <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>.`,
       'contact.form.success': 'Thank you — your message has been sent. I’ll get back to you soon.',
-      'contact.form.error': `The message could not be sent. Please write directly to <a href="mailto:${EMAIL}">${EMAIL}</a> or <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>.`,
+      'contact.form.error': `The message could not be sent. Please write directly to <a href="mailto:${EMAIL}">${EMAIL}</a>, on <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>, or anonymously via <a href="${ANON_BOT_URL}" target="_blank" rel="noopener noreferrer">the bot</a>.`,
       'contact.email.direct': 'Or write directly:',
       'contact.email.address': EMAIL,
       'contact.email.copy': 'Copy email',
       'contact.email.copied': 'Email copied. Let’s start a conversation.',
       'contact.email.copyFallback': 'Please select and copy the email address, or click it to open your email app.',
-      'contact.note': 'Prefer a direct line? Email and Telegram reach me without any middlemen.',
+      'contact.note': 'Prefer a direct line? Email and Telegram reach me without any middlemen — or stay anonymous via the bot.',
       'footer.copy': 'Made with intention. © <span id="year">2026</span> Neon Ghost.',
       'footer.top': 'Back to top',
       'case.meta.title': 'Case studies — Neon Ghost',
@@ -264,6 +267,8 @@
       'contact.title': 'Ваша следующая идея.<br>Наш следующий разговор.',
       'contact.desc': 'Новый веб-сайт, более качественный интерфейс или нечто, что пока не имеет названия. Я с удовольствием вас выслушаю.',
       'contact.telegram': 'Написать в Telegram',
+      'contact.anonymous': 'Написать анонимно',
+      'contact.anonymous.note': 'Хотите остаться анонимным? Бот передаст сообщение мне — имя и email не нужны.',
       'contact.form.label': 'Отправить сообщение',
       'contact.form.name': 'Ваше имя',
       'contact.form.email': 'Ваш email',
@@ -275,18 +280,18 @@
       'contact.form.sending': 'Отправляем…',
       'contact.form.sendingStatus': 'Отправляем сообщение…',
       'contact.form.note': 'На сайте ничего не сохраняется. Кнопка откроет почтовое приложение с готовым письмом.',
-      'contact.form.noteRemote': 'Сообщения доставляются через сервис Formspree.',
+      'contact.form.noteRemote': 'Сообщения отправляются через Formspree и приходят мне на почту — на сайте ничего не сохраняется.',
       'contact.form.required': 'Пожалуйста, заполните все поля.',
       'contact.form.invalidEmail': 'Укажите корректный email.',
       'contact.form.mailto': `Почтовое приложение должно открыться с готовым письмом. Если ничего не произошло, напишите на <a href="mailto:${EMAIL}">${EMAIL}</a> или в <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>.`,
       'contact.form.success': 'Спасибо — сообщение отправлено. Скоро отвечу.',
-      'contact.form.error': `Не удалось отправить сообщение. Напишите напрямую на <a href="mailto:${EMAIL}">${EMAIL}</a> или в <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a>.`,
+      'contact.form.error': `Не удалось отправить сообщение. Напишите напрямую на <a href="mailto:${EMAIL}">${EMAIL}</a>, в <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer">Telegram</a> или анонимно через <a href="${ANON_BOT_URL}" target="_blank" rel="noopener noreferrer">бота</a>.`,
       'contact.email.direct': 'Или напишите напрямую:',
       'contact.email.address': EMAIL,
       'contact.email.copy': 'Скопировать email',
       'contact.email.copied': 'Email скопирован. Давайте начнём разговор.',
       'contact.email.copyFallback': 'Пожалуйста, выделите и скопируйте адрес электронной почты или нажмите на него, чтобы открыть почтовое приложение.',
-      'contact.note': 'Удобнее напрямую? Email и Telegram приведут ко мне без посредников.',
+      'contact.note': 'Удобнее напрямую? Email и Telegram приведут ко мне без посредников — а через бота можно написать анонимно.',
       'footer.copy': 'Сделано с заботой. © <span id="year">2026</span> Neon Ghost.',
       'footer.top': 'Наверх',
       'case.meta.title': 'Кейсы проектов — Neon Ghost',
@@ -470,6 +475,12 @@
 
   if (formNote) {
     formNote.setAttribute('data-i18n', endpointReady ? 'contact.form.noteRemote' : 'contact.form.note');
+    // Keep the visible English note in sync on the first paint as well, when
+    // the other translation rewrites are skipped to save DOM work.
+    if (currentLang === 'en') {
+      const noteText = translations.en[formNote.getAttribute('data-i18n')];
+      if (noteText) formNote.textContent = noteText;
+    }
   }
 
   function renderFormStatus() {

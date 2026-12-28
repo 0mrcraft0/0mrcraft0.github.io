@@ -992,7 +992,31 @@ section[id]{scroll-margin-top: 100px;}
   max-width: 400px;
   line-height: 1.95;
 }
-.contact-copy .button{margin-top: 26px;}
+.contact-actions{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.contact-actions .button{gap: 24px;}
+.contact-copy > p.contact-anon-note{
+  margin-top: 16px;
+  font-size: 11px;
+  line-height: 1.8;
+  max-width: 420px;
+}
+.button-secondary{
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.16);
+  color: var(--text);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07);
+}
+.button-secondary:hover{
+  transform: translateY(-3px);
+  background: rgba(255,255,255,.09);
+  border-color: rgba(190,160,255,.58);
+  box-shadow: 0 12px 34px rgba(155,115,255,.22);
+}
 .contact-details{align-self: center; padding-left: 42px; border-left: 1px solid var(--line);}
 .contact-label{font-size: 11px; color: var(--muted);}
 .email-link{
@@ -1311,7 +1335,7 @@ section[id]{scroll-margin-top: 100px;}
   .contact-copy h2{font-size: 28px;}
   .contact-copy .availability{font-size: 10px;}
   .email-link{font-size: 20px;}
-  .contact-copy .button{margin-top: 18px;}
+  .contact-actions{margin-top: 18px;}
   .expertise-card{padding: 26px 22px; gap: 0 14px;}
   .expertise-card h3{font-size: 15px;}
   .expertise-detail{font-size: 8px;}
@@ -1382,6 +1406,8 @@ section[id]{scroll-margin-top: 100px;}
 }
 @media (max-width: 600px){
   .header-contact{display: none;}
+  .contact-actions{flex-direction: column; align-items: stretch;}
+  .contact-actions .button{width: 100%;}
 }
 
 /* =========================================================
@@ -1412,6 +1438,7 @@ section[id]{scroll-margin-top: 100px;}
   transition: border-color .2s, background .2s, box-shadow .2s;
 }
 .contact-form textarea{resize: vertical; min-height: 112px;}
+.form-honeypot{display: none !important;}
 .contact-form input::placeholder,
 .contact-form textarea::placeholder{color: #8f82a6; opacity: 1;}
 .contact-form input:focus,
@@ -1716,6 +1743,8 @@ section[id]{scroll-margin-top: 100px;}
     rgba(255,255,255,.64);
 }
 [data-theme="light"] .email-link:hover{color: #5630d9;}
+[data-theme="light"] .button-secondary{background: rgba(255,255,255,.72); border-color: var(--line); color: #2e1f4d;}
+[data-theme="light"] .button-secondary:hover{background: #fff; border-color: #6c47ff; box-shadow: 0 12px 30px rgba(74,44,128,.16);}
 [data-theme="light"] .copy-email{background: rgba(255,255,255,.55); border-color: var(--line); color: #3a2a5c;}
 [data-theme="light"] .copy-email:hover{background: #fff; border-color: #6c47ff;}
 [data-theme="light"] .contact-details p{color: var(--muted);}
