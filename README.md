@@ -2,26 +2,44 @@
 
 Personal portfolio, built with HTML, CSS and vanilla JavaScript. Published at https://0mrcraft0.github.io/ using GitHub Pages.
 
+## Pages
+
+- `index.html` — home page: hero, selected work (NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK, FOODORA), about, expertise, contact section with message form and direct contacts.
+- `projects.html` — five case studies (`#nexus`, `#velocity`, `#travel`, `#cyber`, `#food`): challenge, role, stack, solution, link to the live demo and source code on GitHub.
+
 ## Local preview
 
 Open `index.html` in a browser, or serve this directory using any static HTTP server. No build, package installation or backend is required. Google Fonts is optional; system sans-serif fallbacks are provided.
 
 ## Structure
 
-- `index.html`: content, semantic layout, metadata and structured data.
-- `styles.css`: responsive violet/red glass design and illustrated project covers.
-- `app.js`: mobile navigation, active navigation state and email copying.
-- `favicon.svg`: portfolio identity.
+- `index.html` — home page: content, semantic layout, metadata (Open Graph, Twitter, JSON-LD) and structured data.
+- `projects.html` — case studies page with its own metadata and structured data.
+- `styles.css` — responsive violet/red glass design, illustrated project covers, dark and light themes, form and case-study styles.
+- `app.js` — translations (EN/RU), theme switching, mobile navigation, active section highlighting, email copying, message form handling, reveal animations and subtle hero parallax.
+- `og-image.png` — 1200×630 social preview image referenced by `og:image` / `twitter:image`.
+- `favicon.svg` — portfolio identity.
+- `sitemap.xml`, `robots.txt` — indexing files for search engines.
 
 Project covers are illustrative compositions, not screenshots. Each project links to its actual live demo and source repository. Other project repositories are not modified by this site.
 
-## Contact
+## Theme and language
 
-Telegram and email links open direct contact channels. There is no pretend form submission and no data collection. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
+- **Theme**: dark by default, with a light theme. The choice is stored in `localStorage` under `ng-theme`; without a stored choice the site follows the system `prefers-color-scheme`. A tiny inline script in `<head>` applies the saved theme before the page paints, so there is no flash of the wrong theme.
+- **Language**: English by default, switchable to Russian with the header button. The choice is stored under `ng-lang`. Page `<title>`, meta description, Open Graph/Twitter tags, placeholders, `aria-label`s and the `<html lang>` attribute are updated along with the visible text.
+
+## Contact form
+
+The form is honest by design — it never claims a message was sent unless it really was.
+
+- **Default mode (no third-party account required)**: the form has no backend. After client-side validation it opens the visitor's mail app with a prefilled message to `titanik11990@gmail.com` and shows an explanatory notice with direct email and Telegram links. Nothing is stored or sent by the site itself.
+- **Remote mode (optional)**: set the `data-endpoint` attribute on the `.contact-form` element in `index.html` to a real `https://` form endpoint (for example, a Formspree form URL like `https://formspree.io/f/your-id`). In that case the form submits via `fetch` with `Accept: application/json`, shows a success notice only when the endpoint responds with a successful HTTP status, and shows an error notice with direct contacts otherwise. The note under the button switches to "Messages are delivered securely through Formspree." automatically.
+
+Telegram and email links are always available as direct contact channels. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
 
 ## Accessibility
 
-Keyboard navigation, a skip link, visible focus states, labelled mobile navigation, reduced-motion support and selectable text are preserved. Decorative project previews are hidden from assistive technology; their links have accessible names.
+Keyboard navigation, a skip link, visible focus states, labelled mobile navigation, labelled theme and language buttons, reduced-motion support and selectable text are preserved. Decorative project previews are hidden from assistive technology; interactive links have accessible names. Form fields have visible labels, and status messages are announced via a live region.
 
 ## Deployment
 
