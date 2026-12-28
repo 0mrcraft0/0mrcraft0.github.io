@@ -118,7 +118,47 @@ const translations = {
     'contact.email.copy': 'Copy email',
     'contact.note': 'No forms. No lost messages.<br>Just a direct conversation.',
     'footer.copy': 'Made with intention. © <span id="year">2026</span> Neon Ghost.',
-    'footer.top': 'Back to top'
+    'footer.top': 'Back to top',
+    'theme.toggle': 'Toggle theme',
+    'case.kicker': 'Selected case studies',
+    'case.title': 'Behind the work',
+    'case.desc': 'Each project below is a frontend concept with interactive prototype. Open a case to see the task, my role, the stack, and links to the live demo and source code.',
+    'case.meta.role': 'Role',
+    'case.meta.stack': 'Stack',
+    'case.meta.type': 'Type',
+    'case.live': 'Open live demo',
+    'case.nexus.role': 'Product design · Frontend',
+    'case.nexus.stack': 'HTML · CSS · JavaScript',
+    'case.nexus.type': 'Interactive prototype',
+    'case.nexus.challenge': 'The challenge: build an AI workspace that feels like one orbit instead of disconnected tools — chat, image generation, code assistant, documents, billing, and command palette in a single interface.',
+    'case.nexus.solution': 'The solution: a landing page plus a dashboard with sidebar navigation, local chat history, command palette (⌘K), usage metrics, and paper billing. All interactions are frontend-only; real AI and payments require a backend.',
+    'case.velocity.role': 'Web design · Marketplace',
+    'case.velocity.stack': 'HTML · CSS · JavaScript',
+    'case.velocity.type': 'Interactive prototype',
+    'case.velocity.challenge': 'The challenge: a curated car marketplace where filtering by make, price, year, body type, and fuel works instantly, with favourites saved in the browser.',
+    'case.velocity.solution': 'The solution: advanced search with collapsible filters, favourite cars stored in localStorage, responsive navigation with mobile menu, and toast notifications for every action.',
+    'case.travel.role': 'Travel · Interactive prototype',
+    'case.travel.stack': 'HTML · CSS · JavaScript',
+    'case.travel.type': 'Interactive prototype',
+    'case.travel.challenge': 'The challenge: a travel discovery experience where users can browse destinations by category, save places to a personal planner, and see an estimated trip value.',
+    'case.travel.solution': 'The solution: destination grid with category filters (Beach, Mountain, City, Adventure), save/unsave places, trip planner with total value calculation, and shuffle trips.',
+    'case.cyber.role': 'Dashboard · Interactive prototype',
+    'case.cyber.stack': 'HTML · CSS · JavaScript',
+    'case.cyber.type': 'Interactive prototype',
+    'case.cyber.challenge': 'The challenge: a fintech dashboard where portfolio, markets, transactions, and paper trading fit in one sidebar-navigated interface without overwhelming the user.',
+    'case.cyber.solution': 'The solution: view switching between Dashboard, Markets, Portfolio, Transactions, and Security; paper trading with asset selection and order placement; security toggles with toast feedback.',
+    'case.food.role': 'E-commerce · Interactive prototype',
+    'case.food.stack': 'HTML · CSS · JavaScript',
+    'case.food.type': 'Interactive prototype',
+    'case.food.challenge': 'The challenge: a food delivery marketplace with restaurant categories, dish customisation (size, extras), cart with subtotal/delivery/total, and search.',
+    'case.food.solution': 'The solution: restaurant cards with tags and ratings, dish modal with size/extra selection and live price recalculation, cart drawer with quantity controls, and keyboard shortcuts ( / to search, Escape to close).',
+    'contact.form': 'Send a message',
+    'contact.form.name': 'Your name',
+    'contact.form.email': 'Your email',
+    'contact.form.message': 'Message',
+    'contact.form.send': 'Send message',
+    'contact.form.note': 'Sent via Formspree — no spam, no forms backend required.',
+    'contact.email.direct': 'Or write directly:'
   },
   ru: {
     'brand.caption': 'Независимый цифровой дизайнер',
@@ -203,7 +243,47 @@ const translations = {
     'contact.email.copy': 'Скопировать email',
     'contact.note': 'Без форм. Без потерянных сообщений.<br>Просто прямой разговор.',
     'footer.copy': 'Сделано с заботой. © <span id="year">2026</span> Neon Ghost.',
-    'footer.top': 'Наверх'
+    'footer.top': 'Наверх',
+    'theme.toggle': 'Сменить тему',
+    'case.kicker': 'Выбранные кейсы',
+    'case.title': 'За кулисами работ',
+    'case.desc': 'Каждый проект ниже — фронтенд-концепт с интерактивным прототипом. Откройте кейс, чтобы увидеть задачу, мою роль, стек и ссылки на живую демо и исходный код.',
+    'case.meta.role': 'Роль',
+    'case.meta.stack': 'Стек',
+    'case.meta.type': 'Тип',
+    'case.live': 'Открыть демо',
+    'case.nexus.role': 'Дизайн продукта · Frontend',
+    'case.nexus.stack': 'HTML · CSS · JavaScript',
+    'case.nexus.type': 'Интерактивный прототип',
+    'case.nexus.challenge': 'Задача: создать рабочее пространство с ИИ, которое чувствуется как одна орбита, а не разрозненные инструменты — чат, генерация изображений, помощник по коду, документы, биллинг и командная палитра в одном интерфейсе.',
+    'case.nexus.solution': 'Решение: лендинг плюс кабинет с боковой навигацией, локальной историей чата, командной палитрой (⌘K), метриками использования и бумажным биллингом. Все взаимодействия только на фронтенде; настоящий ИИ и платежи требуют бэкенда.',
+    'case.velocity.role': 'Веб-дизайн · Маркетплейс',
+    'case.velocity.stack': 'HTML · CSS · JavaScript',
+    'case.velocity.type': 'Интерактивный прототип',
+    'case.velocity.challenge': 'Задача: курируемая маркетплейс-платформа автомобилей, где фильтрация по марке, цене, году, типу кузова и топливу работает мгновенно, а избранное сохраняется в браузере.',
+    'case.velocity.solution': 'Решение: расширенный поиск с разворачиваемыми фильтрами, избранные автомобили в localStorage, адаптивная навигация с мобильным меню и тост-уведомлениями при каждом действии.',
+    'case.travel.role': 'Путешествия · Интерактивный прототип',
+    'case.travel.stack': 'HTML · CSS · JavaScript',
+    'case.travel.type': 'Интерактивный прототип',
+    'case.travel.challenge': 'Задача: сервис поиска путешествий, где пользователи могут просматривать направления по категориям, сохранять места в личный планировщик и видеть оценочную стоимость поездки.',
+    'case.travel.solution': 'Решение: сетка направлений с фильтрами по категориям (Пляж, Горы, Город, Приключения), сохранение/удаление мест, планировщик поездок с расчётом общей стоимости и перемешивание поездок.',
+    'case.cyber.role': 'Дашборд · Интерактивный прототип',
+    'case.cyber.stack': 'HTML · CSS · JavaScript',
+    'case.cyber.type': 'Интерактивный прототип',
+    'case.cyber.challenge': 'Задача: финтех-дашборд, где портфель, рынки, транзакции и бумажная торговля помещаются в одном интерфейсе с боковой навигацией без перегрузки пользователя.',
+    'case.cyber.solution': 'Решение: переключение представлений между Dashboard, Markets, Portfolio, Transactions и Security; бумажная торговля с выбором актива и оформлением заказа; переключатели безопасности с тост-обратной связью.',
+    'case.food.role': 'Электронная коммерция · Интерактивный прототип',
+    'case.food.stack': 'HTML · CSS · JavaScript',
+    'case.food.type': 'Интерактивный прототип',
+    'case.food.challenge': 'Задача: маркетплейс доставки еды с категориями ресторанов, кастомизацией блюд (размер, дополнения), корзиной с промежуточной суммой/доставкой/итогом и поиском.',
+    'case.food.solution': 'Решение: карточки ресторанов с тегами и рейтингами, модальное окно блюда с выбором размера/дополнений и пересчётом цены в реальном времени, выдвижная корзина с управлением количеством, клавиатурные сокращения (/ для поиска, Escape для закрытия).',
+    'contact.form': 'Отправить сообщение',
+    'contact.form.name': 'Ваше имя',
+    'contact.form.email': 'Ваш email',
+    'contact.form.message': 'Сообщение',
+    'contact.form.send': 'Отправить',
+    'contact.form.note': 'Отправляется через Formspree — без спама и без бэкенда форм.',
+    'contact.email.direct': 'Или напишите напрямую:'
   }
 };
 
@@ -319,4 +399,31 @@ window.addEventListener('scroll', () => {
     });
     ticking = true;
   }
+});
+
+// ---------- Theme toggle ----------
+const THEME_KEY = 'ng-theme';
+const themeToggle = document.querySelector('.theme-toggle');
+const htmlEl = document.documentElement;
+
+function applyTheme(theme) {
+  htmlEl.setAttribute('data-theme', theme);
+  localStorage.setItem(THEME_KEY, theme);
+  const pressed = theme === 'light';
+  themeToggle.setAttribute('aria-pressed', String(pressed));
+  themeToggle.querySelector('.theme-icon').textContent = pressed ? '☀️' : '🌙';
+}
+
+const savedTheme = localStorage.getItem(THEME_KEY);
+if (savedTheme) {
+  applyTheme(savedTheme);
+} else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+  applyTheme('light');
+} else {
+  applyTheme('dark');
+}
+
+themeToggle.addEventListener('click', () => {
+  const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
 });

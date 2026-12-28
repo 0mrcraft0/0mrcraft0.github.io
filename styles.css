@@ -1311,6 +1311,170 @@ section[id]{scroll-margin-top: 100px;}
   *, *::before, *::after{animation: none !important; transition: none !important;}
   .hero-art{transform: none !important;}
 }
+/* Light theme tokens */
+[data-theme="light"]{
+  --ink: #faf7ff;
+  --ink-soft: #efeaff;
+  --text: #1a102e;
+  --muted: #6b5f7f;
+  --violet: #7c5cff;
+  --violet-soft: #9b73ff;
+  --red: #e04562;
+  --red-soft: #ff8aa3;
+  --line: rgba(100,70,150,.16);
+  --glass: rgba(255,255,255,.72);
+  --glass-strong: rgba(255,255,255,.85);
+}
+
+/* Theme toggle */
+.theme-toggle{
+  font-size: 18px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff1a;
+  border-radius: 10px;
+  padding: 7px 10px;
+  transition: background .2s, border-color .2s, color .2s;
+}
+.theme-toggle:hover{background: #ffffff1a; border-color: #d2bfff;}
+.theme-toggle[aria-pressed="true"] .theme-icon{content: "☀️";}
+.theme-toggle[aria-pressed="false"] .theme-icon{content: "🌙";}
+
+/* Contact form */
+.contact-form{
+  display: grid;
+  gap: 14px;
+  margin-top: 10px;
+}
+.contact-form .form-field{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.contact-form input,
+.contact-form textarea{
+  width: 100%;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: var(--text);
+  font: inherit;
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+  outline: 2px solid var(--violet);
+  outline-offset: -1px;
+  border-color: transparent;
+}
+.contact-form .form-note{
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Case studies page */
+.case-hero{
+  padding: 60px 0 40px;
+  text-align: center;
+}
+.case-hero .section-kicker{font-size: 11px; color: var(--muted); margin: 0 0 10px;}
+.case-hero h1{font: 400 clamp(34px, 5vw, 52px)/1.25 var(--display); letter-spacing: -.06em; margin: 0 0 16px;}
+.case-hero > p{font-size: 14px; color: var(--muted); max-width: 620px; margin: 0 auto; line-height: 1.9;}
+.cases-section{padding-bottom: 130px;}
+.cases-grid{display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px;}
+.case-card{
+  border-radius: 26px;
+  overflow: hidden;
+  transition: transform .35s var(--ease-smooth), box-shadow .35s var(--ease-smooth);
+}
+.case-card:hover{transform: translateY(-4px); box-shadow: 0 20px 60px rgba(4,0,15,.25);}
+.case-visual{
+  height: 300px;
+  border: 1px solid #e7d6ff12;
+  border-radius: 26px 26px 0 0;
+  overflow: hidden;
+  position: relative;
+  background: var(--ink-soft);
+}
+.case-tag{
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #1c152c66;
+  backdrop-filter: blur(10px);
+  border: 1px solid #ffffff14;
+  border-radius: 10px;
+  padding: 6px 11px;
+  font-size: 8px;
+  color: #e1d8ed;
+  z-index: 3;
+}
+.case-content{
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.case-content h3{font-size: 18px; font-weight: 700; margin: 0; letter-spacing: .03em;}
+.case-content p{font-size: 13px; color: var(--muted); line-height: 1.9; margin: 0;}
+.case-meta{
+  display: flex;
+  gap: 16px;
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.case-meta strong{color: var(--text);}
+.case-links{
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+/* Responsive cases */
+@media (max-width: 760px){
+  .cases-grid{grid-template-columns: 1fr;}
+  .case-visual{height: 240px;}
+}
+
+/* Update project link wrapper for case study navigation */
+.project-link{
+  display: block;
+  height: 340px;
+  border: 1px solid #e7d6ff12;
+  border-radius: 26px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  margin-bottom: 24px;
+  transition: border-color .35s var(--ease-smooth), box-shadow .35s var(--ease-smooth), transform .45s var(--ease-bounce);
+  text-decoration: none;
+  color: inherit;
+}
+.project-link:hover{
+  border-color: #d6b7ff55;
+  box-shadow: 0 14px 56px #02000845;
+  transform: translateY(-6px) scale(1.01);
+}
+.project-link .visual-open{position: absolute; right: 18px; top: 18px; z-index: 3; width: 32px; height: 32px; border-radius: 50%; background: #ffffff0c; border: 1px solid #ffffff22; text-align: center; line-height: 30px; font-size: 19px; transition: background .2s, transform .35s var(--ease-smooth);}
+.project-link:hover .visual-open{background: #ffffff20; transform: rotate(45deg) scale(1.1);}
+.project-link .mock-window{overflow: hidden;}
+
+@media (max-width: 1100px){
+  .project-link{height: 360px;}
+  .project-wide .project-link{height: 400px;}
+}
+@media (max-width: 760px){
+  .project-link{height: 300px;}
+  .project-wide .project-link{height: 360px;}
+  .food .project-link{height: 290px;}
+}
+@media (max-width: 450px){
+  .project-link, .project-wide .project-link{height: 310px;}
+}
+
 /* Fallback when backdrop-filter unsupported */
 @supports not (backdrop-filter: blur(1px)){
   .glass{background-color: #261a35;}

@@ -1,22 +1,26 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0a1b">
+  <meta name="color-scheme" content="dark light">
   <title>Neon Ghost — Digital design & frontend development</title>
   <meta name="description" content="Independent digital designer and frontend developer. Expressive web experiences where a clear idea meets an interface you want to explore.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Neon Ghost — Digital design & frontend development">
   <meta property="og:description" content="Thoughtful interfaces. Distinctive digital experiences. Explore selected work and start a conversation.">
   <meta property="og:url" content="https://0mrcraft0.github.io/">
+  <meta property="og:image" content="https://0mrcraft0.github.io/og-image.png">
   <link rel="canonical" href="https://0mrcraft0.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/unbounded/v15/-_fGL5rbF8yD4l82JU0K3Vqr447aR8Ln.woff2" crossorigin>
+  <link rel="preload" as="font" href="https://fonts.gstatic.com/s/manrope/v20/bQ62RXj3Brh7l4lG3f7J4g.woff2" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="app.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -24,6 +28,7 @@
   <header class="site-header glass" role="banner">
     <a class="brand" href="#top" aria-label="Neon Ghost home"><span class="brand-symbol" aria-hidden="true">n<span>g</span></span><span>neon ghost<span class="brand-caption" data-i18n="brand.caption">Independent digital creator</span></span></a>
     <nav class="desktop-nav" aria-label="Main navigation"><a href="#work" data-i18n="nav.work">Work</a><a href="#about" data-i18n="nav.about">About</a><a href="#expertise" data-i18n="nav.expertise">Expertise</a></nav>
+    <button class="theme-toggle glass" type="button" aria-label="Switch theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">����</span><span class="visually-hidden" data-i18n="theme.toggle">Toggle theme</span></button>
     <button class="lang-switch glass" type="button" aria-label="Switch language"><span class="lang-current" data-i18n="lang.current">EN</span> <span aria-hidden="true">↕</span></button>
     <a class="header-contact" href="#contact" data-i18n="contact.short">Let’s talk <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
@@ -53,26 +58,30 @@
       <div class="section-heading"><div><p class="section-kicker" data-i18n="work.kicker">A few things I’ve built</p><h2 id="work-title" data-i18n="work.title">Selected work</h2></div><p data-i18n="work.subtitle">Five different worlds.<br>The same attention to detail.</p></div>
       <div class="projects">
         <article class="project project-wide nexus" data-reveal-item>
-          <a class="project-visual" href="https://0mrcraft0.github.io/NEXUS-AI-SaaS-Platform-/" target="_blank" rel="noopener noreferrer" aria-label="Open NEXUS live demo in a new tab">
+          <a class="project-link" href="projects.html#nexus" aria-label="Open NEXUS case study">
             <span class="visual-tag" data-i18n="projects.nexus.tag">AI workspace</span><span class="visual-open" aria-hidden="true">↗</span>
             <div class="mock-window" aria-hidden="true"><div class="window-top"><span class="window-dots">● ● ●</span><span>NEXUS / workspace</span><span>✦</span></div><div class="nexus-layout"><div class="mock-sidebar"><b>✦ NEXUS</b><span class="sidebar-selected">Overview</span><span>AI Chat</span><span>Documents</span><span>Projects</span><span>Settings</span></div><div class="mock-main"><small>Your intelligence layer</small><h3>More room for ideas.</h3><div class="mock-stats"><div><small>Messages</small><b>8,420</b></div><div><small>Time saved</small><b>42h</b></div><div><small>Projects</small><b>12</b></div></div><div class="chart-panel"><span>Activity this week</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div>
           </a>
           <div class="project-info"><div><h3 data-i18n="projects.nexus.title">NEXUS</h3><p data-i18n="projects.nexus.desc">A focused space to think, create and organise.</p><div class="project-tags"><span data-i18n="projects.nexus.tags.0">Product design</span><span data-i18n="projects.nexus.tags.1">Frontend</span><span data-i18n="projects.nexus.tags.2">Interactive prototype</span></div></div><a class="source-link" href="https://github.com/0mrcraft0/NEXUS-AI-SaaS-Platform-" target="_blank" rel="noopener noreferrer" aria-label="NEXUS source code on GitHub" data-i18n="projects.code">Code ↗</a></div>
         </article>
         <article class="project project-wide velocity" data-reveal-item>
-          <a class="project-visual" href="https://0mrcraft0.github.io/VELOCITY-Auto-Marketplace/" target="_blank" rel="noopener noreferrer" aria-label="Open VELOCITY live demo in a new tab"><span class="visual-tag" data-i18n="projects.velocity.tag">Automotive marketplace</span><span class="visual-open" aria-hidden="true">↗</span><div class="velocity-art" aria-hidden="true"><span class="velocity-word">VELOCITY</span><div class="road-line"></div><svg class="car" viewBox="0 0 600 230" fill="none"><defs><linearGradient id="car-paint" x1="160" y1="55" x2="350" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#f6e8cf"/><stop offset=".4" stop-color="#938776"/><stop offset="1" stop-color="#302b2a"/></linearGradient></defs><path d="M40 145 87 123 159 113 219 63Q232 53 265 54L357 59Q380 62 422 106L519 123Q548 128 560 151L561 177 44 177Z" fill="url(#car-paint)" stroke="#d8c6a7" stroke-width="2"/><path d="m187 112 44-43 105 5 56 38Z" fill="#1e1b20" stroke="#c0ad90"/><path d="m292 73 2 38M65 145l68-7m350-5 54 15" stroke="#eee1c5" stroke-width="3"/><circle cx="154" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="154" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/><circle cx="454" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="454" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/></svg><div class="vehicle-label"><span data-i18n="projects.velocity.label">A considered collection.</span><b data-i18n="projects.velocity.cta">Find what moves you.</b></div></div></a>
+          <a class="project-link" href="projects.html#velocity" aria-label="Open VELOCITY case study">
+            <span class="visual-tag" data-i18n="projects.velocity.tag">Automotive marketplace</span><span class="visual-open" aria-hidden="true">↗</span><div class="velocity-art" aria-hidden="true"><span class="velocity-word">VELOCITY</span><div class="road-line"></div><svg class="car" viewBox="0 0 600 230" fill="none"><defs><linearGradient id="car-paint" x1="160" y1="55" x2="350" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#f6e8cf"/><stop offset=".4" stop-color="#938776"/><stop offset="1" stop-color="#302b2a"/></linearGradient></defs><path d="M40 145 87 123 159 113 219 63Q232 53 265 54L357 59Q380 62 422 106L519 123Q548 128 560 151L561 177 44 177Z" fill="url(#car-paint)" stroke="#d8c6a7" stroke-width="2"/><path d="m187 112 44-43 105 5 56 38Z" fill="#1e1b20" stroke="#c0ad90"/><path d="m292 73 2 38M65 145l68-7m350-5 54 15" stroke="#eee1c5" stroke-width="3"/><circle cx="154" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="154" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/><circle cx="454" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="454" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/></svg><div class="vehicle-label"><span data-i18n="projects.velocity.label">A considered collection.</span><b data-i18n="projects.velocity.cta">Find what moves you.</b></div></div></a>
           <div class="project-info"><div><h3 data-i18n="projects.velocity.title">VELOCITY</h3><p data-i18n="projects.velocity.desc">Automotive discovery with a quieter kind of luxury.</p><div class="project-tags"><span data-i18n="projects.velocity.tags.0">Web design</span><span data-i18n="projects.velocity.tags.1">Marketplace</span><span data-i18n="projects.velocity.tags.2">Interactive prototype</span></div></div><a class="source-link" href="https://github.com/0mrcraft0/VELOCITY-Auto-Marketplace" target="_blank" rel="noopener noreferrer" aria-label="VELOCITY source code on GitHub" data-i18n="projects.code">Code ↗</a></div>
         </article>
         <article class="project travel" data-reveal-item>
-          <a class="project-visual" href="https://0mrcraft0.github.io/TRAVELVERSE-Travel-Platform/" target="_blank" rel="noopener noreferrer" aria-label="Open TRAVELVERSE live demo in a new tab"><span class="visual-tag" data-i18n="projects.travel.tag">Travel discovery</span><span class="visual-open" aria-hidden="true">↗</span><div class="travel-art" aria-hidden="true"><div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="travel-type"><small>TRAVELVERSE</small><strong data-i18n="projects.travel.strong">Take the<br>long way.</strong><span data-i18n="projects.travel.span">Somewhere unforgettable.</span></div><div class="travel-ticket glass">✳ &nbsp; Your next chapter</div></div></a>
+          <a class="project-link" href="projects.html#travel" aria-label="Open TRAVELVERSE case study">
+            <span class="visual-tag" data-i18n="projects.travel.tag">Travel discovery</span><span class="visual-open" aria-hidden="true">↗</span><div class="travel-art" aria-hidden="true"><div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="travel-type"><small>TRAVELVERSE</small><strong data-i18n="projects.travel.strong">Take the<br>long way.</strong><span data-i18n="projects.travel.span">Somewhere unforgettable.</span></div><div class="travel-ticket glass">✳ &nbsp; Your next chapter</div></div></a>
           <div class="project-info"><div><h3 data-i18n="projects.travel.title">TRAVELVERSE</h3><p data-i18n="projects.travel.desc">A little curiosity. A whole new horizon.</p><div class="project-tags"><span data-i18n="projects.travel.tags.0">Travel</span><span data-i18n="projects.travel.tags.1">Interactive prototype</span></div></div><a class="source-link" href="https://github.com/0mrcraft0/TRAVELVERSE-Travel-Platform" target="_blank" rel="noopener noreferrer" aria-label="TRAVELVERSE source code on GitHub" data-i18n="projects.code">Code ↗</a></div>
         </article>
         <article class="project cyber" data-reveal-item>
-          <a class="project-visual" href="https://0mrcraft0.github.io/CYBERBANK-FinTech-Dashboard/" target="_blank" rel="noopener noreferrer" aria-label="Open CYBERBANK live demo in a new tab"><span class="visual-tag" data-i18n="projects.cyber.tag">Fintech dashboard</span><span class="visual-open" aria-hidden="true">↗</span><div class="bank-art" aria-hidden="true"><div class="bank-card"><span>CYBERBANK <b>◉</b></span><small data-i18n="projects.cyber.label">Total balance</small><strong>$84,230<span>.56</span></strong><svg viewBox="0 0 280 70"><path d="m0 60 25-14 25 5 25-30 25 8 25-16 25 6 25-14 25 8 25-18 25 5 25-5" fill="none" stroke="#b4ffcb" stroke-width="3"/></svg><div><span data-i18n="projects.cyber.overview">Portfolio overview</span><span>↗ 18.4%</span></div></div></div></a>
+          <a class="project-link" href="projects.html#cyber" aria-label="Open CYBERBANK case study">
+            <span class="visual-tag" data-i18n="projects.cyber.tag">Fintech dashboard</span><span class="visual-open" aria-hidden="true">↗</span><div class="bank-art" aria-hidden="true"><div class="bank-card"><span>CYBERBANK <b>◉</b></span><small data-i18n="projects.cyber.label">Total balance</small><strong>$84,230<span>.56</span></strong><svg viewBox="0 0 280 70"><path d="m0 60 25-14 25 5 25-30 25 8 25-16 25 6 25-14 25 8 25-18 25 5 25-5" fill="none" stroke="#b4ffcb" stroke-width="3"/></svg><div><span data-i18n="projects.cyber.overview">Portfolio overview</span><span>↗ 18.4%</span></div></div></div></a>
           <div class="project-info"><div><h3 data-i18n="projects.cyber.title">CYBERBANK</h3><p data-i18n="projects.cyber.desc">Complex information, made clear.</p><div class="project-tags"><span data-i18n="projects.cyber.tags.0">Dashboard</span><span data-i18n="projects.cyber.tags.1">Interactive prototype</span></div></div><a class="source-link" href="https://github.com/0mrcraft0/CYBERBANK-FinTech-Dashboard" target="_blank" rel="noopener noreferrer" aria-label="CYBERBANK source code on GitHub" data-i18n="projects.code">Code ↗</a></div>
         </article>
         <article class="project food" data-reveal-item>
-          <a class="project-visual" href="https://0mrcraft0.github.io/FOODORA-Food-Delivery/" target="_blank" rel="noopener noreferrer" aria-label="Open FOODORA live demo in a new tab"><span class="visual-tag" data-i18n="projects.food.tag">Food delivery</span><span class="visual-open" aria-hidden="true">↗</span><div class="food-art" aria-hidden="true"><span class="food-word" data-i18n="projects.food.word">Good food.<br>Good mood.</span><div class="plate"><div class="pizza"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="food-pill">FOODORA &nbsp; +</span></div></a>
+          <a class="project-link" href="projects.html#food" aria-label="Open FOODORA case study">
+            <span class="visual-tag" data-i18n="projects.food.tag">Food delivery</span><span class="visual-open" aria-hidden="true">↗</span><div class="food-art" aria-hidden="true"><span class="food-word" data-i18n="projects.food.word">Good food.<br>Good mood.</span><div class="plate"><div class="pizza"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="food-pill">FOODORA &nbsp; +</span></div></a>
           <div class="project-info"><div><h3 data-i18n="projects.food.title">FOODORA</h3><p data-i18n="projects.food.desc">From a craving to a personalised cart.</p><div class="project-tags"><span data-i18n="projects.food.tags.0">E-commerce</span><span data-i18n="projects.food.tags.1">Interactive prototype</span></div></div><a class="source-link" href="https://github.com/0mrcraft0/FOODORA-Food-Delivery" target="_blank" rel="noopener noreferrer" aria-label="FOODORA source code on GitHub" data-i18n="projects.code">Code ↗</a></div>
         </article>
       </div>
@@ -99,7 +108,15 @@
           <a class="button button-primary" href="https://t.me/choto_schemto0" target="_blank" rel="noopener noreferrer" data-i18n="contact.telegram">Talk on Telegram <span aria-hidden="true">↗</span></a>
         </div>
         <div class="contact-details">
-          <span class="contact-label" data-i18n="contact.email.label">Prefer email?</span>
+          <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-i18n-form="contact.form">
+            <span class="contact-label" data-i18n="contact.email.label">Prefer email?</span>
+            <label class="form-field"><span data-i18n="contact.form.name">Your name</span><input type="text" name="name" placeholder="Your name" required></label>
+            <label class="form-field"><span data-i18n="contact.form.email">Your email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+            <label class="form-field"><span data-i18n="contact.form.message">Message</span><textarea name="message" placeholder="Tell me about your project..." required></textarea></label>
+            <button class="button button-primary" type="submit" data-i18n="contact.form.send">Send message <span aria-hidden="true">↗</span></button>
+            <p class="form-note" data-i18n="contact.form.note">Sent via Formspree — no spam, no forms backend required.</p>
+          </form>
+          <span class="contact-label" data-i18n="contact.email.direct">Or write directly:</span>
           <a class="email-link" href="mailto:titanik11990@gmail.com" data-i18n="contact.email.address">titanik11990@gmail.com</a>
           <button class="copy-email" type="button" data-i18n="contact.email.copy">Copy email <span aria-hidden="true">⧉</span></button>
           <div class="contact-rule"></div>
