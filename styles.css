@@ -322,10 +322,10 @@ svg{display: block; width: 100%;}
   isolation: isolate;
 }
 .glass-sculpture{
-  width: 340px;
-  height: 380px;
+  width: 320px;
+  height: 340px;
   position: absolute;
-  top: 72px;
+  top: 60px;
   left: 50%;
   transform: translateX(-50%) rotate(-14deg);
   border-radius: 90px;
@@ -404,15 +404,15 @@ svg{display: block; width: 100%;}
 }
 .art-chip{
   position: absolute;
-  bottom: 86px;
+  bottom: 110px;
   left: 0;
-  padding: 16px 26px;
+  padding: 14px 24px;
   display: flex;
-  gap: 18px;
+  gap: 16px;
   align-items: center;
   border-radius: 24px;
-  font-size: 10px;
-  line-height: 1.75;
+  font-size: 9px;
+  line-height: 1.7;
   transform: rotate(-6deg);
   background-color: #3a20445e;
   animation: drift 5s ease-in-out infinite;
@@ -489,7 +489,7 @@ section[id]{scroll-margin-top: 100px;}
 .project-wide{grid-column: span 3;}
 .project-visual{
   display: block;
-  height: 340px;
+  min-height: 340px;
   border: 1px solid #e7d6ff12;
   border-radius: 26px;
   position: relative;
@@ -502,7 +502,10 @@ section[id]{scroll-margin-top: 100px;}
   box-shadow: 0 14px 56px #02000845;
   transform: translateY(-6px) scale(1.01);
 }
-.project-wide .project-visual{height: 390px;}
+.project-wide .project-visual{min-height: 390px;}
+.mock-window{
+  overflow: hidden;
+}
 .visual-tag{
   position: absolute;
   top: 20px;
@@ -1099,8 +1102,8 @@ section[id]{scroll-margin-top: 100px;}
   .hero-art{transform: scale(.86); transform-origin: center right;}
   .hero-actions{align-items: start; gap: 12px; flex-direction: column;}
   .hero h1{font-size: 46px;}
-  .project-visual{height: 290px;}
-  .project-wide .project-visual{height: 330px;}
+  .project-visual{min-height: 290px;}
+  .project-wide .project-visual{min-height: 330px;}
   .travel-type strong{font-size: 32px;}
   .food-word{font-size: 32px;}
   .plate{right: -60px;}
@@ -1180,10 +1183,10 @@ section[id]{scroll-margin-top: 100px;}
   }
   .project, .project-wide{grid-column: span 1;}
   .project-wide{grid-column: span 2;}
-  .project-wide .project-visual{height: 360px;}
-  .project-visual{height: 300px;}
+  .project-wide .project-visual{min-height: 360px;}
+  .project-visual{min-height: 300px;}
   .food{grid-column: span 2;}
-  .food .project-visual{height: 290px;}
+  .food .project-visual{min-height: 290px;}
   .food-word{font-size: 48px; top: 78px; left: 40px;}
   .food .plate{width: 240px; height: 240px; right: 36px; bottom: -6px;}
   .food .pizza{width: 195px; height: 195px;}
