@@ -404,7 +404,7 @@ svg{display: block; width: 100%;}
 }
 .art-chip{
   position: absolute;
-  bottom: 140px;
+  top: 340px;
   left: 0;
   padding: 12px 20px;
   display: flex;
@@ -498,6 +498,7 @@ section[id]{scroll-margin-top: 100px;}
   position: relative;
   overflow: hidden;
   isolation: isolate;
+  margin-bottom: 24px;
   transition: border-color .35s var(--ease-smooth), box-shadow .35s var(--ease-smooth), transform .45s var(--ease-bounce);
 }
 .project-visual:hover{
