@@ -404,7 +404,7 @@ svg{display: block; width: 100%;}
 }
 .art-chip{
   position: absolute;
-  top: 340px;
+  top: 390px;
   left: 0;
   padding: 12px 20px;
   display: flex;
@@ -492,7 +492,7 @@ section[id]{scroll-margin-top: 100px;}
 .project-wide{grid-column: span 3;}
 .project-visual{
   display: block;
-  min-height: 340px;
+  height: 340px;
   border: 1px solid #e7d6ff12;
   border-radius: 26px;
   position: relative;
@@ -506,7 +506,7 @@ section[id]{scroll-margin-top: 100px;}
   box-shadow: 0 14px 56px #02000845;
   transform: translateY(-6px) scale(1.01);
 }
-.project-wide .project-visual{min-height: 390px;}
+.project-wide .project-visual{height: 390px;}
 .mock-window{
   overflow: hidden;
 }
@@ -1109,8 +1109,8 @@ section[id]{scroll-margin-top: 100px;}
   .projects{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 20px;}
   .project, .project-wide{grid-column: span 1;}
   .project-wide{grid-column: span 2;}
-  .project-visual{min-height: 360px;}
-  .project-wide .project-visual{min-height: 400px;}
+  .project-visual{height: 360px;}
+  .project-wide .project-visual{height: 400px;}
   .travel-type strong{font-size: 32px;}
   .food-word{font-size: 32px;}
   .plate{right: -60px;}
@@ -1189,10 +1189,10 @@ section[id]{scroll-margin-top: 100px;}
   }
   .project, .project-wide{grid-column: span 1;}
   .project-wide{grid-column: span 2;}
-  .project-wide .project-visual{min-height: 360px;}
-  .project-visual{min-height: 300px;}
+  .project-wide .project-visual{height: 360px;}
+  .project-visual{height: 300px;}
   .food{grid-column: span 2;}
-  .food .project-visual{min-height: 290px;}
+  .food .project-visual{height: 290px;}
   .food-word{font-size: 48px; top: 78px; left: 40px;}
   .food .plate{width: 240px; height: 240px; right: 36px; bottom: -6px;}
   .food .pizza{width: 195px; height: 195px;}
