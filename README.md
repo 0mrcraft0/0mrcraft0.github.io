@@ -54,12 +54,9 @@ Direct contact channels are always available: email, Telegram (`https://t.me/cho
 
 Keyboard navigation, a skip link, visible focus states, labelled navigation and landmarks (labels are translated), labelled theme and language buttons, descriptive `alt` texts for case screenshots, reduced-motion support and selectable text are preserved. Decorative project previews are hidden from assistive technology; interactive links have accessible names. Form fields have visible labels, and status messages are announced via a live region.
 
-## Analytics and Search Console (to connect)
+## Analytics
 
-No analytics script is included yet, so the site sets no cookies and loads no trackers. To turn on privacy-friendly, cookie-free analytics, pick one of these and paste its snippet before `</body>` in `index.html`, `projects.html` and `404.html`:
-
-- **GoatCounter** (free for personal sites): register a site, then add `<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`.
-- **Plausible**: register a site, then add `<script defer data-domain="0mrcraft0.github.io" src="https://plausible.io/js/script.js"></script>` (or the snippet your dashboard provides).
+Analytics is connected with [GoatCounter](https://www.goatcounter.com/) (`https://mrcraft069.goatcounter.com`): a small async script in all three pages sends cookie-free pageview counts, and nothing is stored on this site. The dashboard lives at `https://mrcraft069.goatcounter.com/`. If the snippet ever changes, update it before `</body>` in `index.html`, `projects.html` and `404.html`.
 
 For search engines:
 
