@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0a1b">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noindex">
+  <title>Page not found — Neon Ghost</title>
+  <meta name="description" content="This page doesn’t exist or has moved. Head back to the home page or explore the case studies.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@400;500;600;700&amp;display=swap"></noscript>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var theme = localStorage.getItem('ng-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        root.setAttribute('data-theme', theme);
+      } catch (error) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css?v=15">
+  <script src="/app.js?v=15" defer></script>
+</head>
+<body data-page="404">
+  <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="site-header glass" role="banner">
+    <a class="brand" href="/"><span class="brand-symbol" aria-hidden="true">n<span>g</span></span><span>neon ghost<span class="brand-caption" data-i18n="brand.caption">Independent digital creator</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation" data-i18n-aria="nav.main">
+      <a href="/index.html#work" data-i18n="nav.work">Work</a>
+      <a href="/index.html#about" data-i18n="nav.about">About</a>
+      <a href="/index.html#expertise" data-i18n="nav.expertise">Expertise</a>
+      <a href="/index.html#process" data-i18n="nav.process">Process</a>
+      <a href="/projects.html" data-i18n="nav.cases">Case studies</a>
+    </nav>
+    <div class="header-tools">
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☀</span><span class="visually-hidden theme-toggle-label" data-i18n="theme.light">Light theme</span></button>
+      <button class="lang-switch glass" type="button" aria-label="Switch language: EN" data-i18n-aria="lang.switch"><span class="lang-current" data-i18n="lang.current">EN</span> <span aria-hidden="true">↕</span></button>
+    </div>
+    <a class="header-contact" href="/index.html#contact"><span data-i18n="contact.short">Let’s talk</span> <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation" data-i18n-aria="menu.open"><span></span><span></span><span></span></button>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" data-i18n-aria="nav.mobile" hidden>
+      <a href="/index.html#work" data-i18n="nav.work">Work</a>
+      <a href="/index.html#about" data-i18n="nav.about">About</a>
+      <a href="/index.html#expertise" data-i18n="nav.expertise">Expertise</a>
+      <a href="/index.html#process" data-i18n="nav.process">Process</a>
+      <a href="/projects.html" data-i18n="nav.cases">Case studies</a>
+      <a href="/index.html#contact" data-i18n="contact.short">Let’s talk</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="notfound wrap" aria-labelledby="notfound-title">
+      <div class="notfound-stage" aria-hidden="true">
+        <span class="notfound-code">404</span>
+        <span class="notfound-chip glass">ng</span>
+        <span class="notfound-dot"></span>
+      </div>
+      <p class="section-kicker" data-i18n="notfound.kicker">Error 404</p>
+      <h1 id="notfound-title" data-i18n="notfound.title">This page drifted<br>off the map.</h1>
+      <p class="notfound-desc" data-i18n="notfound.desc">The link may be old, or the address has a typo. Everything worth seeing is one click away.</p>
+      <div class="notfound-actions">
+        <a class="button button-primary" href="/"><span data-i18n="notfound.home">Back to home</span><span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" href="/projects.html"><span data-i18n="notfound.cases">See case studies</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="notfound-quick"><span data-i18n="notfound.quick">Or jump straight to:</span> <a href="/index.html#work" data-i18n="nav.work">Work</a> · <a href="/index.html#about" data-i18n="nav.about">About</a> · <a href="/index.html#process" data-i18n="nav.process">Process</a> · <a href="/index.html#contact" data-i18n="contact.short">Let’s talk</a></p>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand footer-brand" href="/"><span class="brand-symbol" aria-hidden="true">n<span>g</span></span><span>neon ghost</span></a>
+    <p data-i18n="footer.copy">Made with intention. © <span id="year">2026</span> Neon Ghost.</p>
+    <a href="/#top"><span data-i18n="footer.top">Back to top</span> <span aria-hidden="true">↑</span></a>
+  </footer>
+  <div class="toast glass" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

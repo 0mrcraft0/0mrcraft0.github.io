@@ -6,24 +6,27 @@
   <meta name="theme-color" content="#0f0a1b">
   <meta name="color-scheme" content="dark light">
   <title>Case studies — Neon Ghost</title>
-  <meta name="description" content="Detailed case studies of Neon Ghost projects: NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK and FOODORA — challenge, role, stack, live demos and source code.">
+  <meta name="description" content="Detailed case studies of Neon Ghost projects: NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK and FOODORA — challenge, key features, real screenshots, live demos and source code.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Neon Ghost">
   <meta property="og:title" content="Case studies — Neon Ghost">
   <meta property="og:description" content="Detailed case studies of Neon Ghost projects: NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK and FOODORA.">
   <meta property="og:url" content="https://0mrcraft0.github.io/projects.html">
-  <meta property="og:image" content="https://0mrcraft0.github.io/og-image.png">
+  <meta property="og:image" content="https://0mrcraft0.github.io/og-projects.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Neon Ghost — glass sculpture and the words: Digital craft. Human feeling.">
+  <meta property="og:image:alt" content="Neon Ghost case studies — NEXUS, VELOCITY and TRAVELVERSE screenshots with the words: Behind the work.">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Case studies — Neon Ghost">
   <meta name="twitter:description" content="Detailed case studies of Neon Ghost projects: NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK and FOODORA.">
-  <meta name="twitter:image" content="https://0mrcraft0.github.io/og-image.png">
+  <meta name="twitter:image" content="https://0mrcraft0.github.io/og-projects.png">
   <link rel="canonical" href="https://0mrcraft0.github.io/projects.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -43,18 +46,19 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=14">
-  <script src="app.js?v=14" defer></script>
+  <link rel="stylesheet" href="styles.css?v=15">
+  <script src="app.js?v=15" defer></script>
 </head>
 <body data-page="projects">
   <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
   <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
   <header class="site-header glass" role="banner">
     <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">n<span>g</span></span><span>neon ghost<span class="brand-caption" data-i18n="brand.caption">Independent digital creator</span></span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
+    <nav class="desktop-nav" aria-label="Main navigation" data-i18n-aria="nav.main">
       <a href="index.html#work" data-i18n="nav.work">Work</a>
       <a href="index.html#about" data-i18n="nav.about">About</a>
       <a href="index.html#expertise" data-i18n="nav.expertise">Expertise</a>
+      <a href="index.html#process" data-i18n="nav.process">Process</a>
       <a href="projects.html" aria-current="page" data-i18n="nav.cases">Case studies</a>
     </nav>
     <div class="header-tools">
@@ -63,10 +67,11 @@
     </div>
     <a class="header-contact" href="index.html#contact"><span data-i18n="contact.short">Let’s talk</span> <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation" data-i18n-aria="menu.open"><span></span><span></span><span></span></button>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" data-i18n-aria="nav.mobile" hidden>
       <a href="index.html#work" data-i18n="nav.work">Work</a>
       <a href="index.html#about" data-i18n="nav.about">About</a>
       <a href="index.html#expertise" data-i18n="nav.expertise">Expertise</a>
+      <a href="index.html#process" data-i18n="nav.process">Process</a>
       <a href="projects.html" aria-current="page" data-i18n="nav.cases">Case studies</a>
       <a href="index.html#contact" data-i18n="contact.short">Let’s talk</a>
     </nav>
@@ -76,115 +81,257 @@
       <div class="case-hero-copy">
         <p class="section-kicker" data-i18n="case.kicker">Selected case studies</p>
         <h1 id="cases-page-title" data-i18n="case.title">Behind the work</h1>
-        <p data-i18n="case.desc">Each project below is a frontend concept with an interactive prototype. Every card covers the challenge, my role, the stack, and links to the live demo and source code.</p>
+        <p data-i18n="case.desc">Each project below is a frontend concept with an interactive prototype. Every case covers the challenge, my role, the stack, real screenshots from the live demo, and links to try it and read the code.</p>
       </div>
+      <nav class="case-nav" aria-label="Jump to a case study" data-i18n-aria="case.nav.label">
+        <a href="#nexus"><span aria-hidden="true">01</span>NEXUS</a>
+        <a href="#velocity"><span aria-hidden="true">02</span>VELOCITY</a>
+        <a href="#travel"><span aria-hidden="true">03</span>TRAVELVERSE</a>
+        <a href="#cyber"><span aria-hidden="true">04</span>CYBERBANK</a>
+        <a href="#food"><span aria-hidden="true">05</span>FOODORA</a>
+      </nav>
     </section>
     <section class="cases-section wrap" id="cases" aria-labelledby="cases-title">
       <h2 class="visually-hidden" id="cases-title" data-i18n="case.listTitle">Case studies</h2>
       <div class="cases-grid">
         <article class="case-card glass nexus" id="nexus" aria-labelledby="case-nexus-title">
-          <div class="case-visual">
+          <div class="case-cover">
             <span class="case-tag" data-i18n="projects.nexus.tag">AI workspace</span>
-            <div class="mock-window" aria-hidden="true"><div class="window-top"><span class="window-dots">● ● ●</span><span>NEXUS / workspace</span><span>✦</span></div><div class="nexus-layout"><div class="mock-sidebar"><b>✦ NEXUS</b><span class="sidebar-selected">Overview</span><span>AI Chat</span><span>Documents</span><span>Projects</span><span>Settings</span></div><div class="mock-main"><small>Your intelligence layer</small><h3>More room for ideas.</h3><div class="mock-stats"><div><small>Messages</small><b>8,420</b></div><div><small>Time saved</small><b>42h</b></div><div><small>Projects</small><b>12</b></div></div><div class="chart-panel"><span>Activity this week</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div>
+            <img class="case-cover-img" src="assets/cases/nexus-1.webp" width="1440" height="900" loading="eager" fetchpriority="high" decoding="async" alt="Landing page: headline, live chat preview and product metrics" data-i18n-alt="case.nexus.shot1">
           </div>
           <div class="case-content">
+            <p class="case-topline"><span class="case-index" aria-hidden="true">01</span><span data-i18n="case.context">Concept project · 2026 · Frontend-only</span></p>
             <h3 id="case-nexus-title" data-i18n="projects.nexus.title">NEXUS</h3>
-            <p data-i18n="projects.nexus.desc">A focused space to think, create and organise.</p>
+            <p class="case-lead" data-i18n="projects.nexus.desc">A focused space to think, create and organise.</p>
             <div class="case-meta">
               <div><strong data-i18n="case.meta.role">Role</strong><span data-i18n="case.nexus.role">Product design · Frontend</span></div>
               <div><strong data-i18n="case.meta.stack">Stack</strong><span data-i18n="case.nexus.stack">HTML · CSS · JavaScript</span></div>
               <div><strong data-i18n="case.meta.type">Type</strong><span data-i18n="case.nexus.type">Interactive prototype</span></div>
             </div>
-            <p data-i18n="case.nexus.challenge">The challenge: build an AI workspace that feels like one orbit instead of disconnected tools — chat, image generation, code assistant, documents, billing, and command palette in a single interface.</p>
-            <p data-i18n="case.nexus.solution">The solution: a landing page plus a dashboard with sidebar navigation, local chat history, command palette (⌘K), usage metrics, and paper billing. All interactions are frontend-only; real AI and payments require a backend.</p>
+            <div class="case-story">
+              <div><h4 class="case-block-label" data-i18n="case.label.challenge">Challenge</h4><p data-i18n="case.nexus.challenge">Build an AI workspace that feels like one orbit instead of disconnected tools — chat, image generation, code assistant, documents, billing, and command palette in a single interface.</p></div>
+              <div><h4 class="case-block-label" data-i18n="case.label.solution">Solution</h4><p data-i18n="case.nexus.solution">A landing page plus a dashboard with sidebar navigation, local chat history, command palette (⌘K), usage metrics, and demo billing. All interactions are frontend-only; real AI and payments require a backend.</p></div>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.features">Key features</h4>
+              <ul class="case-features">
+                <li data-i18n="case.nexus.features.0">Landing page with an interactive AI chat preview</li>
+                <li data-i18n="case.nexus.features.1">Workspace dashboard with sidebar navigation and usage metrics</li>
+                <li data-i18n="case.nexus.features.2">AI chat with history saved in the browser</li>
+                <li data-i18n="case.nexus.features.3">Command palette (⌘K), demo billing and separate tool views</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.shots">Screens from the live demo</h4>
+              <div class="case-shots">
+                <figure><div class="shot-frame"><img src="assets/cases/nexus-2.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Workspace overview: usage cards, activity chart and recent work" data-i18n-alt="case.nexus.shot2"></div><figcaption data-i18n="case.nexus.shot2">Workspace overview: usage cards, activity chart and recent work</figcaption></figure>
+                <figure><div class="shot-frame"><img src="assets/cases/nexus-3.webp" width="1440" height="900" loading="lazy" decoding="async" alt="AI Chat: a conversation with history stored locally" data-i18n-alt="case.nexus.shot3"></div><figcaption data-i18n="case.nexus.shot3">AI Chat: a conversation with history stored locally</figcaption></figure>
+              </div>
+            </div>
+            <div class="case-improve">
+              <h4 class="case-block-label" data-i18n="case.label.improve">What I’d improve next</h4>
+              <p data-i18n="case.nexus.improve">Connect a real LLM and authentication so chat, history and billing move from demo to product; split the growing UI into reusable components.</p>
+            </div>
             <div class="case-links">
               <a class="button button-primary" href="https://0mrcraft0.github.io/NEXUS-AI-SaaS-Platform-/" target="_blank" rel="noopener noreferrer"><span data-i18n="case.live">Open live demo</span><span aria-hidden="true">↗</span></a>
               <a class="source-link" href="https://github.com/0mrcraft0/NEXUS-AI-SaaS-Platform-" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code ↗</a>
             </div>
+            <nav class="case-pager" aria-label="Previous and next case study" data-i18n-aria="case.pager.label">
+              <a href="#food" rel="prev"><span class="pager-dir"><span aria-hidden="true">←</span> <span data-i18n="case.prev">Previous</span></span><span class="pager-name">FOODORA</span></a>
+              <a href="#velocity" rel="next"><span class="pager-dir"><span data-i18n="case.next">Next</span> <span aria-hidden="true">→</span></span><span class="pager-name">VELOCITY</span></a>
+            </nav>
           </div>
         </article>
         <article class="case-card glass velocity" id="velocity" aria-labelledby="case-velocity-title">
-          <div class="case-visual">
+          <div class="case-cover">
             <span class="case-tag" data-i18n="projects.velocity.tag">Automotive marketplace</span>
-            <div class="velocity-art" aria-hidden="true"><span class="velocity-word">VELOCITY</span><div class="road-line"></div><svg class="car" viewBox="0 0 600 230" fill="none"><defs><linearGradient id="car-paint" x1="160" y1="55" x2="350" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#f6e8cf"/><stop offset=".4" stop-color="#938776"/><stop offset="1" stop-color="#302b2a"/></linearGradient></defs><path d="M40 145 87 123 159 113 219 63Q232 53 265 54L357 59Q380 62 422 106L519 123Q548 128 560 151L561 177 44 177Z" fill="url(#car-paint)" stroke="#d8c6a7" stroke-width="2"/><path d="m187 112 44-43 105 5 56 38Z" fill="#1e1b20" stroke="#c0ad90"/><path d="m292 73 2 38M65 145l68-7m350-5 54 15" stroke="#eee1c5" stroke-width="3"/><circle cx="154" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="154" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/><circle cx="454" cy="174" r="39" fill="#151318" stroke="#8c8172" stroke-width="4"/><circle cx="454" cy="174" r="23" fill="#524d49" stroke="#b9b0a0" stroke-width="3"/></svg><div class="vehicle-label"><span data-i18n="projects.velocity.label">A considered collection.</span><b data-i18n="projects.velocity.cta">Find what moves you.</b></div></div>
+            <img class="case-cover-img" src="assets/cases/velocity-1.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Landing page: editorial hero with a quick search panel" data-i18n-alt="case.velocity.shot1">
           </div>
           <div class="case-content">
+            <p class="case-topline"><span class="case-index" aria-hidden="true">02</span><span data-i18n="case.context">Concept project · 2026 · Frontend-only</span></p>
             <h3 id="case-velocity-title" data-i18n="projects.velocity.title">VELOCITY</h3>
-            <p data-i18n="projects.velocity.desc">Automotive discovery with a quieter kind of luxury.</p>
+            <p class="case-lead" data-i18n="projects.velocity.desc">Automotive discovery with a quieter kind of luxury.</p>
             <div class="case-meta">
               <div><strong data-i18n="case.meta.role">Role</strong><span data-i18n="case.velocity.role">Web design · Marketplace</span></div>
               <div><strong data-i18n="case.meta.stack">Stack</strong><span data-i18n="case.velocity.stack">HTML · CSS · JavaScript</span></div>
               <div><strong data-i18n="case.meta.type">Type</strong><span data-i18n="case.velocity.type">Interactive prototype</span></div>
             </div>
-            <p data-i18n="case.velocity.challenge">The challenge: a curated car marketplace where filtering by make, price, year, body type, and fuel works instantly, with favourites saved in the browser.</p>
-            <p data-i18n="case.velocity.solution">The solution: advanced search with collapsible filters, favourite cars stored in localStorage, responsive navigation with mobile menu, and toast notifications for every action.</p>
+            <div class="case-story">
+              <div><h4 class="case-block-label" data-i18n="case.label.challenge">Challenge</h4><p data-i18n="case.velocity.challenge">A curated car marketplace where filtering by make, price, year, body type, and fuel works instantly, with favourites saved in the browser.</p></div>
+              <div><h4 class="case-block-label" data-i18n="case.label.solution">Solution</h4><p data-i18n="case.velocity.solution">Advanced search with collapsible filters, favourite cars stored in localStorage, responsive navigation with a mobile menu, and toast notifications for every action.</p></div>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.features">Key features</h4>
+              <ul class="case-features">
+                <li data-i18n="case.velocity.features.0">Instant filtering by make, price, year, body type and fuel</li>
+                <li data-i18n="case.velocity.features.1">Collapsible advanced search and one-click filter reset</li>
+                <li data-i18n="case.velocity.features.2">Favourites saved in the browser (localStorage)</li>
+                <li data-i18n="case.velocity.features.3">Toast notifications and a responsive mobile menu</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.shots">Screens from the live demo</h4>
+              <div class="case-shots">
+                <figure><div class="shot-frame"><img src="assets/cases/velocity-2.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Featured cars: curated listings with prices, specs and favourites" data-i18n-alt="case.velocity.shot2"></div><figcaption data-i18n="case.velocity.shot2">Featured cars: curated listings with prices, specs and favourites</figcaption></figure>
+                <figure><div class="shot-frame"><img src="assets/cases/velocity-3.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Advanced search: year, body type and fuel filters" data-i18n-alt="case.velocity.shot3"></div><figcaption data-i18n="case.velocity.shot3">Advanced search: year, body type and fuel filters</figcaption></figure>
+              </div>
+            </div>
+            <div class="case-improve">
+              <h4 class="case-block-label" data-i18n="case.label.improve">What I’d improve next</h4>
+              <p data-i18n="case.velocity.improve">Replace the demo inventory with a real listings API, then add side-by-side comparison and financing estimates — the questions car buyers ask next.</p>
+            </div>
             <div class="case-links">
               <a class="button button-primary" href="https://0mrcraft0.github.io/VELOCITY-Auto-Marketplace/" target="_blank" rel="noopener noreferrer"><span data-i18n="case.live">Open live demo</span><span aria-hidden="true">↗</span></a>
               <a class="source-link" href="https://github.com/0mrcraft0/VELOCITY-Auto-Marketplace" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code ↗</a>
             </div>
+            <nav class="case-pager" aria-label="Previous and next case study" data-i18n-aria="case.pager.label">
+              <a href="#nexus" rel="prev"><span class="pager-dir"><span aria-hidden="true">←</span> <span data-i18n="case.prev">Previous</span></span><span class="pager-name">NEXUS</span></a>
+              <a href="#travel" rel="next"><span class="pager-dir"><span data-i18n="case.next">Next</span> <span aria-hidden="true">→</span></span><span class="pager-name">TRAVELVERSE</span></a>
+            </nav>
           </div>
         </article>
         <article class="case-card glass travel" id="travel" aria-labelledby="case-travel-title">
-          <div class="case-visual">
+          <div class="case-cover">
             <span class="case-tag" data-i18n="projects.travel.tag">Travel discovery</span>
-            <div class="travel-art" aria-hidden="true"><div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div><div class="travel-type"><small>TRAVELVERSE</small><strong data-i18n="projects.travel.strong">Take the<br>long way.</strong><span data-i18n="projects.travel.span">Somewhere unforgettable.</span></div><div class="travel-ticket glass">✳ &nbsp; Your next chapter</div></div>
+            <img class="case-cover-img" src="assets/cases/travel-1.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Landing page: editorial hero with flight, hotel and activity search" data-i18n-alt="case.travel.shot1">
           </div>
           <div class="case-content">
+            <p class="case-topline"><span class="case-index" aria-hidden="true">03</span><span data-i18n="case.context">Concept project · 2026 · Frontend-only</span></p>
             <h3 id="case-travel-title" data-i18n="projects.travel.title">TRAVELVERSE</h3>
-            <p data-i18n="projects.travel.desc">A little curiosity. A whole new horizon.</p>
+            <p class="case-lead" data-i18n="projects.travel.desc">A little curiosity. A whole new horizon.</p>
             <div class="case-meta">
               <div><strong data-i18n="case.meta.role">Role</strong><span data-i18n="case.travel.role">Travel · Interactive prototype</span></div>
               <div><strong data-i18n="case.meta.stack">Stack</strong><span data-i18n="case.travel.stack">HTML · CSS · JavaScript</span></div>
               <div><strong data-i18n="case.meta.type">Type</strong><span data-i18n="case.travel.type">Interactive prototype</span></div>
             </div>
-            <p data-i18n="case.travel.challenge">The challenge: a travel discovery experience where users can browse destinations by category, save places to a personal planner, and see an estimated trip value.</p>
-            <p data-i18n="case.travel.solution">The solution: destination grid with category filters (Beach, Mountain, City, Adventure), save/unsave places, trip planner with total value calculation, and shuffle trips.</p>
+            <div class="case-story">
+              <div><h4 class="case-block-label" data-i18n="case.label.challenge">Challenge</h4><p data-i18n="case.travel.challenge">A travel discovery experience where users can browse destinations by category, save places to a personal planner, and see an estimated trip value.</p></div>
+              <div><h4 class="case-block-label" data-i18n="case.label.solution">Solution</h4><p data-i18n="case.travel.solution">Destination grid with category filters, save/unsave places, a trip planner with total value calculation, and trip shuffling.</p></div>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.features">Key features</h4>
+              <ul class="case-features">
+                <li data-i18n="case.travel.features.0">Destinations with category filters (Beach, Mountain, City, Adventure, Slow travel)</li>
+                <li data-i18n="case.travel.features.1">Save places to a personal trip planner</li>
+                <li data-i18n="case.travel.features.2">Estimated trip value recalculated as you save</li>
+                <li data-i18n="case.travel.features.3">Trip shuffling and search tabs for flights, hotels and activities</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.shots">Screens from the live demo</h4>
+              <div class="case-shots">
+                <figure><div class="shot-frame"><img src="assets/cases/travel-2.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Explore: destination grid with category filters" data-i18n-alt="case.travel.shot2"></div><figcaption data-i18n="case.travel.shot2">Explore: destination grid with category filters</figcaption></figure>
+                <figure><div class="shot-frame"><img src="assets/cases/travel-3.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Trip planner: saved places, day order and estimated value" data-i18n-alt="case.travel.shot3"></div><figcaption data-i18n="case.travel.shot3">Trip planner: saved places, day order and estimated value</figcaption></figure>
+              </div>
+            </div>
+            <div class="case-improve">
+              <h4 class="case-block-label" data-i18n="case.label.improve">What I’d improve next</h4>
+              <p data-i18n="case.travel.improve">Connect live flight and hotel APIs, add travel dates to the planner and replace the estimated value with real availability and prices.</p>
+            </div>
             <div class="case-links">
               <a class="button button-primary" href="https://0mrcraft0.github.io/TRAVELVERSE-Travel-Platform/" target="_blank" rel="noopener noreferrer"><span data-i18n="case.live">Open live demo</span><span aria-hidden="true">↗</span></a>
               <a class="source-link" href="https://github.com/0mrcraft0/TRAVELVERSE-Travel-Platform" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code ↗</a>
             </div>
+            <nav class="case-pager" aria-label="Previous and next case study" data-i18n-aria="case.pager.label">
+              <a href="#velocity" rel="prev"><span class="pager-dir"><span aria-hidden="true">←</span> <span data-i18n="case.prev">Previous</span></span><span class="pager-name">VELOCITY</span></a>
+              <a href="#cyber" rel="next"><span class="pager-dir"><span data-i18n="case.next">Next</span> <span aria-hidden="true">→</span></span><span class="pager-name">CYBERBANK</span></a>
+            </nav>
           </div>
         </article>
         <article class="case-card glass cyber" id="cyber" aria-labelledby="case-cyber-title">
-          <div class="case-visual">
+          <div class="case-cover">
             <span class="case-tag" data-i18n="projects.cyber.tag">Fintech dashboard</span>
-            <div class="bank-art" aria-hidden="true"><div class="bank-card"><span>CYBERBANK <b>◉</b></span><small data-i18n="projects.cyber.label">Total balance</small><strong>$84,230<span>.56</span></strong><svg viewBox="0 0 280 70"><path d="m0 60 25-14 25 5 25-30 25 8 25-16 25 6 25-14 25 8 25-18 25 5 25-5" fill="none" stroke="#b4ffcb" stroke-width="3"/></svg><div><span data-i18n="projects.cyber.overview">Portfolio overview</span><span>↗ 18.4%</span></div></div></div>
+            <img class="case-cover-img" src="assets/cases/cyber-1.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Dashboard: balance, profit and loss, portfolio chart and asset mix" data-i18n-alt="case.cyber.shot1">
           </div>
           <div class="case-content">
+            <p class="case-topline"><span class="case-index" aria-hidden="true">04</span><span data-i18n="case.context">Concept project · 2026 · Frontend-only</span></p>
             <h3 id="case-cyber-title" data-i18n="projects.cyber.title">CYBERBANK</h3>
-            <p data-i18n="projects.cyber.desc">Complex information, made clear.</p>
+            <p class="case-lead" data-i18n="projects.cyber.desc">Complex information, made clear.</p>
             <div class="case-meta">
               <div><strong data-i18n="case.meta.role">Role</strong><span data-i18n="case.cyber.role">Dashboard · Interactive prototype</span></div>
               <div><strong data-i18n="case.meta.stack">Stack</strong><span data-i18n="case.cyber.stack">HTML · CSS · JavaScript</span></div>
               <div><strong data-i18n="case.meta.type">Type</strong><span data-i18n="case.cyber.type">Interactive prototype</span></div>
             </div>
-            <p data-i18n="case.cyber.challenge">The challenge: a fintech dashboard where portfolio, markets, transactions, and paper trading fit in one sidebar-navigated interface without overwhelming the user.</p>
-            <p data-i18n="case.cyber.solution">The solution: view switching between Dashboard, Markets, Portfolio, Transactions, and Security; paper trading with asset selection and order placement; security toggles with toast feedback.</p>
+            <div class="case-story">
+              <div><h4 class="case-block-label" data-i18n="case.label.challenge">Challenge</h4><p data-i18n="case.cyber.challenge">A fintech dashboard where portfolio, markets, transactions, and paper trading fit in one sidebar-navigated interface without overwhelming the user.</p></div>
+              <div><h4 class="case-block-label" data-i18n="case.label.solution">Solution</h4><p data-i18n="case.cyber.solution">View switching between Dashboard, Markets, Portfolio, Transactions and Security; paper trading with asset selection and order placement; security toggles with toast feedback.</p></div>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.features">Key features</h4>
+              <ul class="case-features">
+                <li data-i18n="case.cyber.features.0">Five views — Dashboard, Markets, Portfolio, Transactions and Security — in one sidebar</li>
+                <li data-i18n="case.cyber.features.1">Portfolio charts, asset allocation and performance breakdowns</li>
+                <li data-i18n="case.cyber.features.2">Paper trading: pick an asset, buy or sell, place a simulated order</li>
+                <li data-i18n="case.cyber.features.3">Security toggles with instant toast feedback</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.shots">Screens from the live demo</h4>
+              <div class="case-shots">
+                <figure><div class="shot-frame"><img src="assets/cases/cyber-2.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Markets: asset table with filters and a paper order form" data-i18n-alt="case.cyber.shot2"></div><figcaption data-i18n="case.cyber.shot2">Markets: asset table with filters and a paper order form</figcaption></figure>
+                <figure><div class="shot-frame"><img src="assets/cases/cyber-3.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Security: protection score and account control toggles" data-i18n-alt="case.cyber.shot3"></div><figcaption data-i18n="case.cyber.shot3">Security: protection score and account control toggles</figcaption></figure>
+              </div>
+            </div>
+            <div class="case-improve">
+              <h4 class="case-block-label" data-i18n="case.label.improve">What I’d improve next</h4>
+              <p data-i18n="case.cyber.improve">Connect live market data, keep transactions between sessions and add accessible tables behind every chart so the numbers work for everyone.</p>
+            </div>
             <div class="case-links">
               <a class="button button-primary" href="https://0mrcraft0.github.io/CYBERBANK-FinTech-Dashboard/" target="_blank" rel="noopener noreferrer"><span data-i18n="case.live">Open live demo</span><span aria-hidden="true">↗</span></a>
               <a class="source-link" href="https://github.com/0mrcraft0/CYBERBANK-FinTech-Dashboard" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code ↗</a>
             </div>
+            <nav class="case-pager" aria-label="Previous and next case study" data-i18n-aria="case.pager.label">
+              <a href="#travel" rel="prev"><span class="pager-dir"><span aria-hidden="true">←</span> <span data-i18n="case.prev">Previous</span></span><span class="pager-name">TRAVELVERSE</span></a>
+              <a href="#food" rel="next"><span class="pager-dir"><span data-i18n="case.next">Next</span> <span aria-hidden="true">→</span></span><span class="pager-name">FOODORA</span></a>
+            </nav>
           </div>
         </article>
         <article class="case-card glass food" id="food" aria-labelledby="case-food-title">
-          <div class="case-visual">
+          <div class="case-cover">
             <span class="case-tag" data-i18n="projects.food.tag">Food delivery</span>
-            <div class="food-art" aria-hidden="true"><span class="food-word" data-i18n="projects.food.word">Good food.<br>Good mood.</span><div class="plate"><div class="pizza"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="food-pill">FOODORA &nbsp; +</span></div>
+            <img class="case-cover-img" src="assets/cases/food-1.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Landing page: hero with a featured dish and menu categories" data-i18n-alt="case.food.shot1">
           </div>
           <div class="case-content">
+            <p class="case-topline"><span class="case-index" aria-hidden="true">05</span><span data-i18n="case.context">Concept project · 2026 · Frontend-only</span></p>
             <h3 id="case-food-title" data-i18n="projects.food.title">FOODORA</h3>
-            <p data-i18n="projects.food.desc">From a craving to a personalised cart.</p>
+            <p class="case-lead" data-i18n="projects.food.desc">From a craving to a personalised cart.</p>
             <div class="case-meta">
               <div><strong data-i18n="case.meta.role">Role</strong><span data-i18n="case.food.role">E-commerce · Interactive prototype</span></div>
               <div><strong data-i18n="case.meta.stack">Stack</strong><span data-i18n="case.food.stack">HTML · CSS · JavaScript</span></div>
               <div><strong data-i18n="case.meta.type">Type</strong><span data-i18n="case.food.type">Interactive prototype</span></div>
             </div>
-            <p data-i18n="case.food.challenge">The challenge: a food delivery marketplace with restaurant categories, dish customisation (size, extras), cart with subtotal/delivery/total, and search.</p>
-            <p data-i18n="case.food.solution">The solution: restaurant cards with tags and ratings, dish modal with size/extra selection and live price recalculation, cart drawer with quantity controls, and keyboard shortcuts ( / to search, Escape to close).</p>
+            <div class="case-story">
+              <div><h4 class="case-block-label" data-i18n="case.label.challenge">Challenge</h4><p data-i18n="case.food.challenge">A food delivery marketplace with restaurant categories, dish customisation (size, extras), cart with subtotal/delivery/total, and search.</p></div>
+              <div><h4 class="case-block-label" data-i18n="case.label.solution">Solution</h4><p data-i18n="case.food.solution">Restaurant cards with tags and ratings, a dish modal with size/extra selection and live price recalculation, a cart drawer with quantity controls, and keyboard shortcuts ( / to search, Escape to close).</p></div>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.features">Key features</h4>
+              <ul class="case-features">
+                <li data-i18n="case.food.features.0">Restaurant cards with tags, ratings and delivery times</li>
+                <li data-i18n="case.food.features.1">Dish modal with sizes and extras that recalculates the price live</li>
+                <li data-i18n="case.food.features.2">Cart drawer with quantity controls, delivery fee and total</li>
+                <li data-i18n="case.food.features.3">Search and keyboard shortcuts (/ to search, Esc to close)</li>
+              </ul>
+            </div>
+            <div class="case-block">
+              <h4 class="case-block-label" data-i18n="case.label.shots">Screens from the live demo</h4>
+              <div class="case-shots">
+                <figure><div class="shot-frame"><img src="assets/cases/food-2.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Restaurants: cards with ratings, delivery time and offers" data-i18n-alt="case.food.shot2"></div><figcaption data-i18n="case.food.shot2">Restaurants: cards with ratings, delivery time and offers</figcaption></figure>
+                <figure><div class="shot-frame"><img src="assets/cases/food-3.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Dish modal: choose a size and extras, total updates live" data-i18n-alt="case.food.shot3"></div><figcaption data-i18n="case.food.shot3">Dish modal: choose a size and extras, total updates live</figcaption></figure>
+              </div>
+            </div>
+            <div class="case-improve">
+              <h4 class="case-block-label" data-i18n="case.label.improve">What I’d improve next</h4>
+              <p data-i18n="case.food.improve">Move menus and orders to a backend with real checkout and delivery tracking, and add filters for different diets.</p>
+            </div>
             <div class="case-links">
               <a class="button button-primary" href="https://0mrcraft0.github.io/FOODORA-Food-Delivery/" target="_blank" rel="noopener noreferrer"><span data-i18n="case.live">Open live demo</span><span aria-hidden="true">↗</span></a>
               <a class="source-link" href="https://github.com/0mrcraft0/FOODORA-Food-Delivery" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code ↗</a>
             </div>
+            <nav class="case-pager" aria-label="Previous and next case study" data-i18n-aria="case.pager.label">
+              <a href="#cyber" rel="prev"><span class="pager-dir"><span aria-hidden="true">←</span> <span data-i18n="case.prev">Previous</span></span><span class="pager-name">CYBERBANK</span></a>
+              <a href="#nexus" rel="next"><span class="pager-dir"><span data-i18n="case.next">Next</span> <span aria-hidden="true">→</span></span><span class="pager-name">NEXUS</span></a>
+            </nav>
           </div>
         </article>
       </div>
@@ -196,6 +343,6 @@
     <a href="index.html#top"><span data-i18n="footer.top">Back to top</span> <span aria-hidden="true">↑</span></a>
   </footer>
   <div class="toast glass" role="status" aria-live="polite" aria-atomic="true"></div>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Neon Ghost — case studies","url":"https://0mrcraft0.github.io/projects.html","itemListElement":[{"@type":"ListItem","position":1,"url":"https://0mrcraft0.github.io/projects.html#nexus","name":"NEXUS — AI workspace"},{"@type":"ListItem","position":2,"url":"https://0mrcraft0.github.io/projects.html#velocity","name":"VELOCITY — automotive marketplace"},{"@type":"ListItem","position":3,"url":"https://0mrcraft0.github.io/projects.html#travel","name":"TRAVELVERSE — travel discovery"},{"@type":"ListItem","position":4,"url":"https://0mrcraft0.github.io/projects.html#cyber","name":"CYBERBANK — fintech dashboard"},{"@type":"ListItem","position":5,"url":"https://0mrcraft0.github.io/projects.html#food","name":"FOODORA — food delivery"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Neon Ghost — case studies","url":"https://0mrcraft0.github.io/projects.html","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"NEXUS — AI workspace","headline":"NEXUS","url":"https://0mrcraft0.github.io/projects.html#nexus","image":"https://0mrcraft0.github.io/assets/cases/nexus-1.webp","description":"A focused AI workspace concept: landing page, dashboard, AI chat with local history, image generator, code assistant and document analyzer.","genre":"Web design","keywords":"AI workspace, SaaS, dashboard, frontend, interactive prototype","inLanguage":"en","creator":{"@type":"Person","name":"Neon Ghost","url":"https://0mrcraft0.github.io/"},"sameAs":"https://github.com/0mrcraft0/NEXUS-AI-SaaS-Platform-","workExample":{"@type":"WebSite","name":"NEXUS live demo","url":"https://0mrcraft0.github.io/NEXUS-AI-SaaS-Platform-/"}}},{"@type":"ListItem","position":2,"item":{"@type":"CreativeWork","name":"VELOCITY — automotive marketplace","headline":"VELOCITY","url":"https://0mrcraft0.github.io/projects.html#velocity","image":"https://0mrcraft0.github.io/assets/cases/velocity-1.webp","description":"An automotive marketplace concept with instant filtering, collapsible advanced search, favourites and a responsive layout.","genre":"Web design","keywords":"automotive, marketplace, filters, favourites, frontend","inLanguage":"en","creator":{"@type":"Person","name":"Neon Ghost","url":"https://0mrcraft0.github.io/"},"sameAs":"https://github.com/0mrcraft0/VELOCITY-Auto-Marketplace","workExample":{"@type":"WebSite","name":"VELOCITY live demo","url":"https://0mrcraft0.github.io/VELOCITY-Auto-Marketplace/"}}},{"@type":"ListItem","position":3,"item":{"@type":"CreativeWork","name":"TRAVELVERSE — travel discovery","headline":"TRAVELVERSE","url":"https://0mrcraft0.github.io/projects.html#travel","image":"https://0mrcraft0.github.io/assets/cases/travel-1.webp","description":"A travel discovery concept with destination categories, saved places, a trip planner and estimated trip value.","genre":"Web design","keywords":"travel, discovery, trip planner, frontend, interactive prototype","inLanguage":"en","creator":{"@type":"Person","name":"Neon Ghost","url":"https://0mrcraft0.github.io/"},"sameAs":"https://github.com/0mrcraft0/TRAVELVERSE-Travel-Platform","workExample":{"@type":"WebSite","name":"TRAVELVERSE live demo","url":"https://0mrcraft0.github.io/TRAVELVERSE-Travel-Platform/"}}},{"@type":"ListItem","position":4,"item":{"@type":"CreativeWork","name":"CYBERBANK — fintech dashboard","headline":"CYBERBANK","url":"https://0mrcraft0.github.io/projects.html#cyber","image":"https://0mrcraft0.github.io/assets/cases/cyber-1.webp","description":"A fintech dashboard concept with portfolio charts, markets, paper trading and security controls in one sidebar-navigated interface.","genre":"Web design","keywords":"fintech, dashboard, portfolio, paper trading, frontend","inLanguage":"en","creator":{"@type":"Person","name":"Neon Ghost","url":"https://0mrcraft0.github.io/"},"sameAs":"https://github.com/0mrcraft0/CYBERBANK-FinTech-Dashboard","workExample":{"@type":"WebSite","name":"CYBERBANK live demo","url":"https://0mrcraft0.github.io/CYBERBANK-FinTech-Dashboard/"}}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"FOODORA — food delivery","headline":"FOODORA","url":"https://0mrcraft0.github.io/projects.html#food","image":"https://0mrcraft0.github.io/assets/cases/food-1.webp","description":"A food delivery concept with restaurant listings, dish customisation, a cart drawer and live price calculation.","genre":"Web design","keywords":"food delivery, e-commerce, cart, frontend, interactive prototype","inLanguage":"en","creator":{"@type":"Person","name":"Neon Ghost","url":"https://0mrcraft0.github.io/"},"sameAs":"https://github.com/0mrcraft0/FOODORA-Food-Delivery","workExample":{"@type":"WebSite","name":"FOODORA live demo","url":"https://0mrcraft0.github.io/FOODORA-Food-Delivery/"}}}]}</script>
 </body>
 </html>
