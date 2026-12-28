@@ -230,7 +230,6 @@ function applyLang(lang) {
     }
   });
 
-  // Re-apply year span inside footer copy if overwritten by translation containing <span id="year">
   const yearSpan = document.querySelector('#year');
   if (yearSpan) yearSpan.textContent = new Date().getFullYear();
 }

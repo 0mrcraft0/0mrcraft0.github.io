@@ -243,9 +243,10 @@ svg{display: block; width: 100%;}
   font-family: var(--display);
   font-size: clamp(42px, 5vw, 80px);
   font-weight: 500;
-  line-height: 1.18;
-  letter-spacing: -.07em;
+  line-height: 1.25;
+  letter-spacing: -.04em;
   margin: 30px 0 26px;
+  overflow-wrap: anywhere;
 }
 .hero-description{
   color: var(--muted);
