@@ -46,7 +46,7 @@
       'work.title': 'Selected work',
       'work.subtitle': 'Five different worlds.<br>The same attention to detail.',
       'work.footnote': 'Independent concept projects. Open a case to explore more screens and try the live demo.',
-      'projects.code': 'Code ↗',
+      'projects.code': 'Code',
       'projects.nexus.tag': 'AI workspace',
       'projects.nexus.title': 'NEXUS',
       'projects.nexus.desc': 'A focused space to think, create and organise.',
@@ -279,7 +279,7 @@
       'work.title': 'Отобранные работы',
       'work.subtitle': 'Пять разных миров.<br>То же внимание к деталям.',
       'work.footnote': 'Независимые концепт-проекты. Откройте кейс, чтобы увидеть больше экранов и попробовать демо-версию.',
-      'projects.code': 'Код ↗',
+      'projects.code': 'Код',
       'projects.nexus.tag': 'Рабочее пространство с ИИ',
       'projects.nexus.title': 'NEXUS',
       'projects.nexus.desc': 'Сосредоточенное пространство для мыслей, творчества и организации.',
@@ -505,9 +505,7 @@
     if (themeMeta) themeMeta.setAttribute('content', isLight ? '#f7f3ff' : '#0f0a1b');
     if (!themeToggle) return;
     themeToggle.setAttribute('aria-pressed', String(isLight));
-    const icon = $('.theme-icon', themeToggle);
     const label = $('.theme-toggle-label', themeToggle);
-    if (icon) icon.textContent = isLight ? '☀' : '☾';
     if (label) label.textContent = t(isLight ? 'theme.light' : 'theme.dark') || '';
   }
 
@@ -581,7 +579,7 @@
     if (mobileNav && !mobileNav.hidden && !event.target.closest('.site-header')) setMenu(false);
   });
 
-  const desktopMedia = window.matchMedia('(min-width: 761px)');
+  const desktopMedia = window.matchMedia('(min-width: 821px)');
   onMediaChange(desktopMedia, (event) => {
     if (event.matches) setMenu(false);
   });
