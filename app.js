@@ -172,15 +172,11 @@
       'case.listTitle': 'Case studies',
       'case.desc': 'Each project below is a frontend concept with an interactive prototype. Every case covers the challenge, my role, the stack, real screenshots from the live demo, and links to try it and read the code.',
       'case.nav.label': 'Jump to a case study',
-      'case.pager.label': 'Previous and next case study',
-      'case.prev': 'Previous',
-      'case.next': 'Next',
       'case.context': 'Concept project · 2026 · Frontend-only',
       'case.label.challenge': 'Challenge',
       'case.label.solution': 'Solution',
       'case.label.features': 'Key features',
       'case.label.shots': 'Screens from the live demo',
-      'case.label.improve': 'What I’d improve next',
       'case.meta.role': 'Role',
       'case.meta.stack': 'Stack',
       'case.meta.type': 'Type',
@@ -194,7 +190,6 @@
       'case.nexus.features.1': 'Workspace dashboard with sidebar navigation and usage metrics',
       'case.nexus.features.2': 'AI chat with history saved in the browser',
       'case.nexus.features.3': 'Command palette (⌘K), demo billing and separate tool views',
-      'case.nexus.improve': 'Connect a real LLM and authentication so chat, history and billing move from demo to product; split the growing UI into reusable components.',
       'case.nexus.shot1': 'Landing page: headline, live chat preview and product metrics',
       'case.nexus.shot2': 'Workspace overview: usage cards, activity chart and recent work',
       'case.nexus.shot3': 'AI Chat: a conversation with history stored locally',
@@ -207,7 +202,6 @@
       'case.velocity.features.1': 'Collapsible advanced search and one-click filter reset',
       'case.velocity.features.2': 'Favourites saved in the browser (localStorage)',
       'case.velocity.features.3': 'Toast notifications and a responsive mobile menu',
-      'case.velocity.improve': 'Replace the demo inventory with a real listings API, then add side-by-side comparison and financing estimates — the questions car buyers ask next.',
       'case.velocity.shot1': 'Landing page: editorial hero with a quick search panel',
       'case.velocity.shot2': 'Featured cars: curated listings with prices, specs and favourites',
       'case.velocity.shot3': 'Advanced search: year, body type and fuel filters',
@@ -220,7 +214,6 @@
       'case.travel.features.1': 'Save places to a personal trip planner',
       'case.travel.features.2': 'Estimated trip value recalculated as you save',
       'case.travel.features.3': 'Trip shuffling and search tabs for flights, hotels and activities',
-      'case.travel.improve': 'Connect live flight and hotel APIs, add travel dates to the planner and replace the estimated value with real availability and prices.',
       'case.travel.shot1': 'Landing page: editorial hero with flight, hotel and activity search',
       'case.travel.shot2': 'Explore: destination grid with category filters',
       'case.travel.shot3': 'Trip planner: saved places, day order and estimated value',
@@ -233,7 +226,6 @@
       'case.cyber.features.1': 'Portfolio charts, asset allocation and performance breakdowns',
       'case.cyber.features.2': 'Paper trading: pick an asset, buy or sell, place a simulated order',
       'case.cyber.features.3': 'Security toggles with instant toast feedback',
-      'case.cyber.improve': 'Connect live market data, keep transactions between sessions and add accessible tables behind every chart so the numbers work for everyone.',
       'case.cyber.shot1': 'Dashboard: balance, profit and loss, portfolio chart and asset mix',
       'case.cyber.shot2': 'Markets: asset table with filters and a paper order form',
       'case.cyber.shot3': 'Security: protection score and account control toggles',
@@ -246,7 +238,6 @@
       'case.food.features.1': 'Dish modal with sizes and extras that recalculates the price live',
       'case.food.features.2': 'Cart drawer with quantity controls, delivery fee and total',
       'case.food.features.3': 'Search and keyboard shortcuts (/ to search, Esc to close)',
-      'case.food.improve': 'Move menus and orders to a backend with real checkout and delivery tracking, and add filters for different diets.',
       'case.food.shot1': 'Landing page: hero with a featured dish and menu categories',
       'case.food.shot2': 'Restaurants: cards with ratings, delivery time and offers',
       'case.food.shot3': 'Dish modal: choose a size and extras, total updates live'
@@ -413,15 +404,11 @@
       'case.listTitle': 'Кейсы',
       'case.desc': 'Каждый проект ниже — фронтенд-концепт с интерактивным прототипом. В кейсе — задача, моя роль, стек, реальные скриншоты живой демо-версии и ссылки, чтобы попробовать её и посмотреть код.',
       'case.nav.label': 'Перейти к кейсу',
-      'case.pager.label': 'Предыдущий и следующий кейс',
-      'case.prev': 'Предыдущий',
-      'case.next': 'Следующий',
       'case.context': 'Концепт-проект · 2026 · Только фронтенд',
       'case.label.challenge': 'Задача',
       'case.label.solution': 'Решение',
       'case.label.features': 'Ключевые возможности',
       'case.label.shots': 'Экраны из живой демо-версии',
-      'case.label.improve': 'Что бы я улучшил',
       'case.meta.role': 'Роль',
       'case.meta.stack': 'Стек',
       'case.meta.type': 'Тип',
@@ -435,7 +422,6 @@
       'case.nexus.features.1': 'Дашборд с боковой навигацией и метриками использования',
       'case.nexus.features.2': 'ИИ-чат с историей, которая сохраняется в браузере',
       'case.nexus.features.3': 'Командная палитра (⌘K), учебный биллинг и отдельные инструменты',
-      'case.nexus.improve': 'Подключить настоящую LLM и авторизацию, чтобы чат, история и биллинг стали продуктом, а не демо; разбить растущий интерфейс на переиспользуемые компоненты.',
       'case.nexus.shot1': 'Лендинг: заголовок, превью чата и метрики продукта',
       'case.nexus.shot2': 'Обзор рабочего пространства: карточки метрик, график активности и последние задачи',
       'case.nexus.shot3': 'AI Chat: диалог с историей, сохранённой локально',
@@ -448,7 +434,6 @@
       'case.velocity.features.1': 'Раскрывающийся расширенный поиск и сброс фильтров в один клик',
       'case.velocity.features.2': 'Избранное, которое сохраняется в браузере (localStorage)',
       'case.velocity.features.3': 'Тост-уведомления и адаптивное мобильное меню',
-      'case.velocity.improve': 'Заменить демо-каталог реальным API объявлений и добавить сравнение автомобилей и расчёт финансирования — то, что нужно покупателю дальше.',
       'case.velocity.shot1': 'Лендинг: выразительный первый экран с панелью быстрого поиска',
       'case.velocity.shot2': 'Избранные автомобили: карточки с ценой, характеристиками и избранным',
       'case.velocity.shot3': 'Расширенный поиск: фильтры по году, типу кузова и топливу',
@@ -461,7 +446,6 @@
       'case.travel.features.1': 'Сохранение мест в личный планировщик поездки',
       'case.travel.features.2': 'Оценочная стоимость поездки, которая пересчитывается при сохранении',
       'case.travel.features.3': 'Перемешивание поездок и вкладки поиска авиабилетов, отелей и активностей',
-      'case.travel.improve': 'Подключить живые API авиабилетов и отелей, добавить даты в планировщик и заменить оценочную стоимость реальными ценами и доступностью.',
       'case.travel.shot1': 'Лендинг: выразительный первый экран с поиском авиабилетов, отелей и активностей',
       'case.travel.shot2': 'Explore: сетка направлений с фильтрами по категориям',
       'case.travel.shot3': 'Планировщик поездки: сохранённые места, порядок дней и оценочная стоимость',
@@ -474,7 +458,6 @@
       'case.cyber.features.1': 'Графики портфеля, распределение активов и динамика доходности',
       'case.cyber.features.2': 'Учебная торговля: выбор актива, покупка или продажа, оформление симулированного ордера',
       'case.cyber.features.3': 'Переключатели безопасности с мгновенной обратной связью',
-      'case.cyber.improve': 'Подключить живые рыночные данные, сохранять транзакции между сессиями и добавить доступные таблицы под каждым графиком, чтобы цифрами могли пользоваться все.',
       'case.cyber.shot1': 'Dashboard: баланс, прибыль и убыток, график портфеля и структура активов',
       'case.cyber.shot2': 'Markets: таблица активов с фильтрами и форма учебного ордера',
       'case.cyber.shot3': 'Security: оценка защиты и переключатели безопасности аккаунта',
@@ -487,7 +470,6 @@
       'case.food.features.1': 'Модальное окно блюда с размерами и дополнениями и пересчётом цены на лету',
       'case.food.features.2': 'Выдвижная корзина с количеством, стоимостью доставки и итогом',
       'case.food.features.3': 'Поиск и горячие клавиши (/ — поиск, Esc — закрыть)',
-      'case.food.improve': 'Перенести меню и заказы на бэкенд с настоящим чекаутом и отслеживанием доставки, добавить фильтры по типу питания.',
       'case.food.shot1': 'Лендинг: первый экран с фирменным блюдом и категориями меню',
       'case.food.shot2': 'Рестораны: карточки с рейтингом, временем доставки и акциями',
       'case.food.shot3': 'Окно блюда: выбор размера и дополнений, итог пересчитывается на лету'
@@ -499,7 +481,9 @@
   const PAGE_RAW = document.body.getAttribute('data-page');
   const PAGE = PAGE_RAW === 'projects' || PAGE_RAW === '404' ? PAGE_RAW : 'home';
 
-  let currentLang = 'en';
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  const preferredLanguage = browserLanguages.find((language) => /^(ru|en)(?:-|$)/i.test(language || ''));
+  let currentLang = /^ru(?:-|$)/i.test(preferredLanguage || '') ? 'ru' : 'en';
   try {
     const storedLang = localStorage.getItem(LANG_KEY);
     if (storedLang === 'en' || storedLang === 'ru') currentLang = storedLang;

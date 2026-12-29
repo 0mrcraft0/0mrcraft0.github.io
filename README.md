@@ -5,7 +5,7 @@ Personal portfolio, built with HTML, CSS and vanilla JavaScript. Published at ht
 ## Pages
 
 - `index.html` — home page: hero with a short offer, selected work (NEXUS, VELOCITY, TRAVELVERSE, CYBERBANK, FOODORA), about, expertise, how I work (process and formats), contact section with message form and direct contacts.
-- `projects.html` — five long-form case studies (`#nexus`, `#velocity`, `#travel`, `#cyber`, `#food`): quick jump chips, context line, role/stack/type, challenge and solution, key features, real screenshots from the live demo, "what I'd improve next", links to the live demo and source code, and previous/next case navigation.
+- `projects.html` — five case studies with jump links, context, role, stack, challenge, solution, key features, demo screenshots, and links to the live demo and source code.
 - `404.html` — custom not-found page with links back to the home page, case studies and key sections. Uses root-absolute asset paths because GitHub Pages serves it for missing URLs at any depth, and is marked `noindex`.
 
 ## Local preview
@@ -30,7 +30,7 @@ Home-page project covers are illustrative compositions; the case studies on `pro
 ## Theme and language
 
 - **Theme**: dark by default, with a light theme. The choice is stored in `localStorage` under `ng-theme`; without a stored choice the site follows the system `prefers-color-scheme`. A tiny inline script in `<head>` applies the saved theme before the page paints, so there is no flash of the wrong theme.
-- **Language**: English by default, switchable to Russian with the header button. The choice is stored under `ng-lang`. Page `<title>`, meta description, Open Graph/Twitter tags, placeholders, `aria-label`s, image `alt` texts, `figcaption`s and the `<html lang>` attribute are updated along with the visible text.
+- **Language**: Russian for Russian-language browsers on first visit, English otherwise. The header button switches languages. The choice is stored under `ng-lang`. Page `<title>`, meta description, Open Graph/Twitter tags, placeholders, `aria-label`s, image `alt` texts, `figcaption`s and the `<html lang>` attribute are updated along with the visible text.
 
 ## Case studies
 
@@ -38,8 +38,8 @@ Each case on `projects.html` is a single-column long-read card:
 
 - a window-style cover strip with the project category and the real landing-page screenshot;
 - a context line (`Concept project · 2026 · Frontend-only`), role, stack and type;
-- **Challenge / Solution** blocks, **Key features** list, **Screens from the live demo** (two captioned screenshots) and an honest **What I'd improve next** note;
-- live demo and source code links, plus previous/next case navigation. The chips at the top jump to a case and highlight the case currently in view.
+- **Challenge / Solution** blocks, **Key features** list, **Screens from the live demo** (two captioned screenshots);
+- live demo and source code links. The chips at the top jump to a case and highlight the case currently in view.
 
 ## Contact form
 
