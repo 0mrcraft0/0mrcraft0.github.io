@@ -17,7 +17,7 @@ Open `index.html` in a browser, or serve this directory using any static HTTP se
 - `index.html` — home page: content, semantic layout, metadata (Open Graph, Twitter, JSON-LD `Person`) and structured data.
 - `projects.html` — case studies page with its own metadata, separate Open Graph cover (`og-projects.png`) and JSON-LD `ItemList` of `CreativeWork` entries.
 - `404.html` — not-found page (theme and language aware, `noindex`).
-- `styles.css` — responsive violet/red glass design, illustrated project covers on the home page, dark and light themes, form, process, case-study and 404 styles.
+- `styles.css` — responsive violet/red glass design, project screenshot previews on the home page, dark and light themes, form, process, case-study and 404 styles.
 - `app.js` — translations (EN/RU), theme switching, mobile navigation, active section and active case highlighting, email copying, message form handling, reveal animations and subtle hero parallax.
 - `assets/cases/*.webp` — 15 real screenshots of the live demos (1440×900): one cover and two gallery shots per case.
 - `og-image.png` — 1200×630 social preview image for the home page.
@@ -25,7 +25,7 @@ Open `index.html` in a browser, or serve this directory using any static HTTP se
 - `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` — site icons and web app manifest generated from the same identity mark.
 - `sitemap.xml`, `robots.txt` — indexing files for search engines.
 
-Home-page project covers are illustrative compositions; the case studies on `projects.html` show real screenshots of the live demos. Each project links to its actual live demo and source repository. Other project repositories are not modified by this site.
+Home-page project covers and the case studies show screenshots of the live demos. Each project links to its actual live demo and source repository. Other project repositories are not modified by this site.
 
 ## Theme and language
 
@@ -68,3 +68,7 @@ After a code snippet is added, bump the `?v=` query string on `styles.css` / `ap
 ## Deployment
 
 Push to `main` to trigger `.github/workflows/deploy-pages.yml`. GitHub Pages must use GitHub Actions as its source. The workflow publishes the static site without a build step.
+
+## Glass artwork
+
+The hero artwork is a 3200 × 2720 lossless WebP. To regenerate it, run `npm ci --prefix tools` and `npm run render --prefix tools`. The site itself requires no build step.

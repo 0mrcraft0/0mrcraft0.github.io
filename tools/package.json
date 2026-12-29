@@ -1,0 +1,10 @@
+{
+  "name": "neon-ghost-artwork",
+  "private": true,
+  "scripts": {
+    "render": "node render-sculpture.cjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
