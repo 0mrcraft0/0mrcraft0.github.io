@@ -27,6 +27,11 @@ Open `index.html` in a browser, or serve this directory using any static HTTP se
 
 Home-page project covers and the case studies show screenshots of the live demos. Each project links to its actual live demo and source repository. Other project repositories are not modified by this site.
 
+## CV and screenshot viewer
+
+- The home page links directly to each live demo. Case screenshots open in a keyboard-accessible dialog with zoom and Escape to close.
+- The CV download follows the selected language. PDFs are in `assets/cv/` and editable HTML/CSS sources are in `resume/`. Update both PDFs after changing the sources.
+
 ## Theme and language
 
 - **Theme**: dark by default, with a light theme. The choice is stored in `localStorage` under `ng-theme`; without a stored choice the site follows the system `prefers-color-scheme`. A tiny inline script in `<head>` applies the saved theme before the page paints, so there is no flash of the wrong theme.

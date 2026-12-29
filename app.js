@@ -173,6 +173,24 @@
       'case.listTitle': 'Case studies',
       'case.desc': 'Each project below is a frontend concept with an interactive prototype. Every case covers the challenge, my role, the stack, real screenshots from the live demo, and links to try it and read the code.',
       'case.nav.label': 'Jump to a case study',
+      "projects.demo": "Live demo",
+      "cv.download": "Download CV",
+      "case.label.result": "Prototype outcome",
+      "projects.nexus.demoAria": "NEXUS live demo",
+      "case.nexus.result": "The prototype combines a workspace dashboard and chat with browser-stored history. A command palette opens tools from the keyboard. AI responses and billing are demo interactions.",
+      "projects.velocity.demoAria": "VELOCITY live demo",
+      "case.velocity.result": "The catalogue filters listings by make, price, year, body type and fuel. Visitors can save favourites in the browser and reset the search in one action.",
+      "projects.travel.demoAria": "TRAVEL live demo",
+      "case.travel.result": "Visitors can filter destinations, save places to a trip plan and see the estimated total update as the selection changes.",
+      "projects.cyber.demoAria": "CYBER live demo",
+      "case.cyber.result": "The dashboard brings five views together and includes a simulated buy/sell flow. Portfolio charts and asset allocation use demo data.",
+      "projects.food.demoAria": "FOOD live demo",
+      "case.food.result": "Visitors can customise a dish, see its price change and adjust quantities in the cart. The drawer calculates the subtotal and delivery fee.",
+      "gallery.open": "Enlarge screenshot",
+      "gallery.title": "Screenshot viewer",
+      "gallery.zoomIn": "Zoom in",
+      "gallery.zoomOut": "Zoom out",
+      "gallery.close": "Close",
       'case.context': 'Concept project · 2026 · Frontend-only',
       'case.label.challenge': 'Challenge',
       'case.label.solution': 'Solution',
@@ -263,9 +281,9 @@
       'theme.dark': 'Тёмная тема',
       'contact.short': 'Связаться',
       'hero.availability': 'Открыт к новым проектам',
-      'hero.title': 'Цифровое ремесло.<br>Человеческий подход.',
-      'hero.description': 'Я — Neon Ghost. Я проектирую и разрабатываю выразительные веб-опыты, где чёткая идея встречается с интерфейсом, который хочется исследовать.',
-      'hero.offer': 'Лендинги, интерфейсы и frontend-сборка для стартапов и небольших команд.',
+      'hero.title': 'Цифровой дизайн.<br>Человеческий подход.',
+      'hero.description': 'Я — Neon Ghost. Проектирую и разрабатываю выразительные сайты и интерфейсы для стартапов и небольших команд.',
+      'hero.offer': 'Лендинги, веб-интерфейсы и frontend-разработка.',
       'hero.explore': 'Посмотреть работы',
       'hero.contact': 'Есть идея?',
       'hero.note': 'От первого эскиза<br>до последнего взаимодействия.',
@@ -282,7 +300,7 @@
       'projects.code': 'Код',
       'projects.nexus.tag': 'Рабочее пространство с ИИ',
       'projects.nexus.title': 'NEXUS',
-      'projects.nexus.desc': 'Сосредоточенное пространство для мыслей, творчества и организации.',
+      'projects.nexus.desc': 'Рабочее пространство для заметок, идей и задач.',
       'projects.nexus.tags.0': 'Дизайн продукта',
       'projects.nexus.tags.1': 'Frontend',
       'projects.nexus.tags.2': 'Интерактивный прототип',
@@ -290,7 +308,7 @@
       'projects.nexus.source': 'Исходный код NEXUS на GitHub',
       'projects.velocity.tag': 'Автомобильный маркетплейс',
       'projects.velocity.title': 'VELOCITY',
-      'projects.velocity.desc': 'Открытие автомобилей с более тихой роскошью.',
+      'projects.velocity.desc': 'Каталог автомобилей с акцентом на сдержанный премиальный стиль.',
       'projects.velocity.tags.0': 'Веб-дизайн',
       'projects.velocity.tags.1': 'Маркетплейс',
       'projects.velocity.tags.2': 'Интерактивный прототип',
@@ -309,7 +327,7 @@
       'projects.travel.source': 'Исходный код TRAVELVERSE на GitHub',
       'projects.cyber.tag': 'Финтех-дашборд',
       'projects.cyber.title': 'CYBERBANK',
-      'projects.cyber.desc': 'Сложная информация, сделанная понятной.',
+      'projects.cyber.desc': 'Понятный обзор финансов и операций.',
       'projects.cyber.tags.0': 'Дашборд',
       'projects.cyber.tags.1': 'Интерактивный прототип',
       'projects.cyber.label': 'Общий баланс',
@@ -318,7 +336,7 @@
       'projects.cyber.source': 'Исходный код CYBERBANK на GitHub',
       'projects.food.tag': 'Доставка еды',
       'projects.food.title': 'FOODORA',
-      'projects.food.desc': 'От желания до персонализированной корзины.',
+      'projects.food.desc': 'Выбор блюд и настройка заказа в корзине.',
       'projects.food.tags.0': 'Электронная коммерция',
       'projects.food.tags.1': 'Интерактивный прототип',
       'projects.food.word': 'Хорошая еда.<br>Хорошее настроение.',
@@ -327,28 +345,28 @@
       'about.kicker': 'Человек за пикселями',
       'about.title': 'Хороший дизайн — это<br>не просто внешний вид.',
       'about.desc1': 'Это то, как течёт страница. Как реагирует кнопка. Как быстро человек находит то, зачем пришёл.',
-      'about.desc2': 'Я объединяю дизайн и frontend-разработку, превращая идеи в обдуманные интерфейсы с чёткой точкой зрения. Меня волнуют детали, которые делают опыт естественным — не просто эффектным.',
+      'about.desc2': 'Я объединяю дизайн и frontend-разработку, превращая идеи в обдуманные интерфейсы с чёткой точкой зрения. Особое внимание уделяю деталям, которые делают интерфейс понятным и удобным.',
       'about.github': 'Найдите меня на GitHub',
       'about.art.top': 'Любопытный ум.<br>Обдуманный подход.',
       'expertise.kicker': 'От идеи до взаимодействия',
-      'expertise.title': 'Что я приношу',
-      'expertise.subtitle': 'Маленький набор инструментов.<br>Много возможностей.',
+      'expertise.title': 'Чем могу помочь',
+      'expertise.subtitle': 'Маленький набор инструментов.<br>Разные задачи.',
       'expertise.items.0.title': 'Дизайн интерфейса',
       'expertise.items.0.desc': 'Сильное визуальное направление, продуманная иерархия и макеты, которые дают контенту место.',
       'expertise.items.0.detail': 'Визуальная идентичность · Макеты · UI-системы',
       'expertise.items.1.title': 'Frontend-разработка',
-      'expertise.items.1.desc': 'Адаптивные веб-сайты, собранные с заботой, от самого маленького экрана до полноценного рабочего стола.',
+      'expertise.items.1.desc': 'Адаптивные сайты для телефонов, планшетов и компьютеров.',
       'expertise.items.1.detail': 'HTML · CSS · JavaScript',
-      'expertise.items.2.title': 'Интерактивные опыты',
+      'expertise.items.2.title': 'Интерактивные прототипы',
       'expertise.items.2.desc': 'Полезные взаимодействия, понятная обратная связь и детали, которые делают интерфейс законченным продуктом.',
       'expertise.items.2.detail': 'Прототипирование · Движение · Пользовательские потоки',
       'process.kicker': 'Как я работаю',
       'process.title': 'От первого сообщения<br>до запуска.',
-      'process.subtitle': 'Четыре спокойных шага.<br>Без чёрных ящиков.',
+      'process.subtitle': 'Четыре этапа с понятным результатом на каждом.',
       'process.steps.0.title': 'Брифинг',
       'process.steps.0.desc': 'Обсуждаем цель, аудиторию и объём. До старта вы получаете понятный план, сроки и стоимость.',
       'process.steps.1.title': 'Структура и прототип',
-      'process.steps.1.desc': 'Продумываю сценарий и ключевые экраны, чтобы мы совпали во взглядах на опыт до полировки визуала.',
+      'process.steps.1.desc': 'Продумываю сценарий и ключевые экраны, чтобы согласовать сценарий до финального дизайна.',
       'process.steps.2.title': 'Дизайн и сборка',
       'process.steps.2.desc': 'Проектирую интерфейс и собираю его на чистых HTML, CSS и JavaScript — адаптивно, быстро и доступно.',
       'process.steps.3.title': 'Запуск и полировка',
@@ -359,9 +377,9 @@
       'process.formats.1.title': 'Сайт или веб-приложение',
       'process.formats.1.desc': 'Многостраничные сайты, дашборды и сервисы с понятной структурой и запасом для роста.',
       'process.formats.2.title': 'Frontend по дизайну',
-      'process.formats.2.desc': 'Точная адаптивная сборка готового макета — с анимацией, состояниями и рабочими интерактивами.',
+      'process.formats.2.desc': 'Точная адаптивная сборка готового макета — с анимацией, состояниями и рабочими элементами управления.',
       'contact.availability': 'Давайте создадим то, что захочется исследовать',
-      'contact.title': 'Ваша следующая идея.<br>Наш следующий разговор.',
+      'contact.title': 'Обсудим ваш проект?',
       'contact.desc': 'Новый веб-сайт, более качественный интерфейс или нечто, что пока не имеет названия. Я с удовольствием вас выслушаю.',
       'contact.telegram': 'Написать в Telegram',
       'contact.anonymous': 'Написать анонимно',
@@ -406,6 +424,24 @@
       'case.listTitle': 'Кейсы',
       'case.desc': 'Каждый проект ниже — фронтенд-концепт с интерактивным прототипом. В кейсе — задача, моя роль, стек, реальные скриншоты живой демо-версии и ссылки, чтобы попробовать её и посмотреть код.',
       'case.nav.label': 'Перейти к кейсу',
+      "projects.demo": "Демо",
+      "cv.download": "Скачать CV",
+      "case.label.result": "Итог прототипа",
+      "projects.nexus.demoAria": "NEXUS — открыть демо",
+      "case.nexus.result": "В прототипе объединены кабинет и чат с историей в браузере. Командная палитра открывает инструменты с клавиатуры. Ответы ИИ и биллинг работают в демонстрационном режиме.",
+      "projects.velocity.demoAria": "VELOCITY — открыть демо",
+      "case.velocity.result": "Каталог фильтрует объявления по марке, цене, году, кузову и топливу. Избранное сохраняется в браузере, а фильтры сбрасываются одним действием.",
+      "projects.travel.demoAria": "TRAVEL — открыть демо",
+      "case.travel.result": "Посетитель может отфильтровать направления, сохранить места в план поездки и увидеть, как меняется примерная стоимость.",
+      "projects.cyber.demoAria": "CYBER — открыть демо",
+      "case.cyber.result": "Пять разделов объединены в одном интерфейсе. Покупка и продажа имитируются, графики портфеля и распределение активов используют демонстрационные данные.",
+      "projects.food.demoAria": "FOOD — открыть демо",
+      "case.food.result": "Посетитель может выбрать размер и дополнения к блюду, увидеть новую цену и изменить количество в корзине. Корзина рассчитывает промежуточную сумму и доставку.",
+      "gallery.open": "Увеличить скриншот",
+      "gallery.title": "Просмотр скриншота",
+      "gallery.zoomIn": "Увеличить",
+      "gallery.zoomOut": "Уменьшить",
+      "gallery.close": "Закрыть",
       'case.context': 'Концепт-проект · 2026 · Только фронтенд',
       'case.label.challenge': 'Задача',
       'case.label.solution': 'Решение',
@@ -430,8 +466,8 @@
       'case.velocity.role': 'Веб-дизайн · Маркетплейс',
       'case.velocity.stack': 'HTML · CSS · JavaScript',
       'case.velocity.type': 'Интерактивный прототип',
-      'case.velocity.challenge': 'Курируемый маркетплейс автомобилей, где фильтрация по марке, цене, году, типу кузова и топливу работает мгновенно, а избранное сохраняется в браузере.',
-      'case.velocity.solution': 'Расширенный поиск с раскрывающимися фильтрами, избранные автомобили в localStorage, адаптивная навигация с мобильным меню и тост-уведомления при каждом действии.',
+      'case.velocity.challenge': 'Каталог автомобилей, где фильтрация по марке, цене, году, типу кузова и топливу работает мгновенно, а избранное сохраняется в браузере.',
+      'case.velocity.solution': 'Расширенный поиск с раскрывающимися фильтрами, избранные автомобили в localStorage, адаптивная навигация с мобильным меню и всплывающие уведомления при каждом действии.',
       'case.velocity.features.0': 'Мгновенная фильтрация по марке, цене, году, типу кузова и топливу',
       'case.velocity.features.1': 'Раскрывающийся расширенный поиск и сброс фильтров в один клик',
       'case.velocity.features.2': 'Избранное, которое сохраняется в браузере (localStorage)',
@@ -455,7 +491,7 @@
       'case.cyber.stack': 'HTML · CSS · JavaScript',
       'case.cyber.type': 'Интерактивный прототип',
       'case.cyber.challenge': 'Финтех-дашборд, где портфель, рынки, транзакции и бумажная торговля помещаются в одном интерфейсе с боковой навигацией без перегрузки пользователя.',
-      'case.cyber.solution': 'Переключение представлений между Dashboard, Markets, Portfolio, Transactions и Security; бумажная торговля с выбором актива и оформлением заказа; переключатели безопасности с тост-обратной связью.',
+      'case.cyber.solution': 'Переключение представлений между Dashboard, Markets, Portfolio, Transactions и Security; бумажная торговля с выбором актива и оформлением заказа; переключатели безопасности с мгновенной обратной связью.',
       'case.cyber.features.0': 'Пять разделов — Dashboard, Markets, Portfolio, Transactions и Security — в одной боковой навигации',
       'case.cyber.features.1': 'Графики портфеля, распределение активов и динамика доходности',
       'case.cyber.features.2': 'Учебная торговля: выбор актива, покупка или продажа, оформление симулированного ордера',
@@ -702,6 +738,7 @@
   function applyLang(lang, options = {}) {
     const { persist = true, rewrite = true } = options;
     currentLang = lang === 'ru' ? 'ru' : 'en';
+    $$('[data-cv-link]').forEach((link) => { link.href = 'assets/cv/neon-ghost-' + currentLang + '.pdf'; });
     htmlEl.lang = currentLang;
     htmlEl.setAttribute('data-lang', currentLang);
     if (persist) {
@@ -863,6 +900,44 @@
     }
   });
 
+  // ---------- Screenshot viewer ----------
+  const lightbox = $('#screenshot-lightbox');
+  if (lightbox && typeof lightbox.showModal === "function") {
+    const image = $('.lightbox-image', lightbox);
+    const caption = $('.lightbox-caption', lightbox);
+    const viewport = $('.lightbox-viewport', lightbox);
+    const zoom = $('.lightbox-zoom', lightbox);
+    const close = $('.lightbox-close', lightbox);
+    let trigger = null;
+    const setZoom = (enabled) => {
+      lightbox.classList.toggle('is-zoomed', enabled);
+      zoom.setAttribute('aria-pressed', String(enabled));
+      zoom.setAttribute('data-i18n', enabled ? 'gallery.zoomOut' : 'gallery.zoomIn');
+      zoom.textContent = t(enabled ? 'gallery.zoomOut' : 'gallery.zoomIn');
+      viewport.scrollTo(0, 0);
+    };
+    $$('.screenshot-trigger').forEach((link) => link.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const original = $('img', link);
+      if (!original) return;
+      event.preventDefault();
+      trigger = link;
+      image.src = link.href;
+      image.alt = original.alt;
+      caption.textContent = original.alt;
+      setZoom(false);
+      lightbox.showModal();
+      close.focus();
+    }));
+    zoom.addEventListener('click', () => setZoom(zoom.getAttribute('aria-pressed') !== 'true'));
+    close.addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox) lightbox.close(); });
+    lightbox.addEventListener('close', () => {
+      image.removeAttribute('src');
+      trigger?.focus();
+      trigger = null;
+    });
+  }
   // ---------- Init ----------
   updateThemeUI();
   applyLang(currentLang, { persist: false, rewrite: currentLang !== 'en' });
