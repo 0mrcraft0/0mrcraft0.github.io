@@ -2609,3 +2609,5 @@ html:has(.lightbox[open]){overflow: hidden;}
 .case-video video{display:block;width:100%;max-height:65vh;margin-top:14px;border-radius:10px;background:#111}
 .case-next{display:inline-flex;margin-top:18px;color:var(--accent,#9276ff);font-weight:600;text-decoration:none}
 .case-next:hover{text-decoration:underline}
+
+@media(max-width:600px){.hero .hero-description{order:3;margin:16px 0}.hero .hero-actions{order:4;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}.hero .hero-art{order:5;margin:20px auto 0}.hero .hero-offer{order:6}.hero .hero-actions .cv-link{font-size:14px}.hero .hero-actions .button{padding-inline:14px}.hero .hero-actions .text-link{font-size:14px}}.case-links{flex-wrap:wrap;gap:12px}body[data-single] .case-hero{padding-bottom:24px}body[data-single] .case-card{margin-top:0}body[data-single] .case-hero h1{font-size:clamp(26px,6.4vw,94px);overflow-wrap:anywhere}.case-read{font-size:14px}.case-hero .try-case{margin-top:22px}.case-hero .case-nav{flex-wrap:wrap}

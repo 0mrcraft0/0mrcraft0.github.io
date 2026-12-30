@@ -477,7 +477,7 @@
       'case.velocity.features.0': 'Мгновенная фильтрация по марке, цене, году, типу кузова и топливу',
       'case.velocity.features.1': 'Раскрывающийся расширенный поиск и сброс фильтров в один клик',
       'case.velocity.features.2': 'Избранное, которое сохраняется в браузере (localStorage)',
-      'case.velocity.features.3': 'Тост-уведомления и адаптивное мобильное меню',
+      'case.velocity.features.3': 'Всплывающие уведомления и адаптивное мобильное меню',
       'case.velocity.shot1': 'Лендинг и поиск автомобилей',
       'case.velocity.shot2': 'Каталог с ценами и избранным',
       'case.velocity.shot3': 'Характеристики автомобиля и локальный запрос',
@@ -496,11 +496,11 @@
       'case.cyber.role': 'Дашборд · Интерактивный прототип',
       'case.cyber.stack': 'HTML · CSS · JavaScript',
       'case.cyber.type': 'Интерактивный прототип',
-      'case.cyber.challenge': 'Финтех-дашборд, где портфель, рынки, транзакции и бумажная торговля помещаются в одном интерфейсе с боковой навигацией без перегрузки пользователя.',
+      'case.cyber.challenge': 'Финтех-дашборд, где портфель, рынки, транзакции и учебная торговля помещаются в одном интерфейсе с боковой навигацией без перегрузки пользователя.',
       'case.cyber.solution': "Пять разделов панели, фильтры рынка, учебный журнал сделок и локальные настройки безопасности.",
       'case.cyber.features.0': 'Пять разделов — Dashboard, Markets, Portfolio, Transactions и Security — в одной боковой навигации',
       'case.cyber.features.1': "Обзор портфеля и расчёт стоимости позиций",
-      'case.cyber.features.2': 'Учебная торговля: выбор актива, покупка или продажа, оформление симулированного ордера',
+      'case.cyber.features.2': 'Учебная торговля: выбор актива, покупка или продажа, оформление учебной заявки',
       'case.cyber.features.3': "Локальное сохранение настроек безопасности",
       'case.cyber.shot1': 'Панель с обзором портфеля',
       'case.cyber.shot2': 'Фильтры рынка и учебная торговля',
@@ -508,7 +508,7 @@
       'case.food.role': 'Электронная коммерция · Интерактивный прототип',
       'case.food.stack': 'HTML · CSS · JavaScript',
       'case.food.type': 'Интерактивный прототип',
-      'case.food.challenge': 'Маркетплейс доставки еды с категориями ресторанов, кастомизацией блюд (размер, дополнения), корзиной с промежуточной суммой, доставкой и итогом, а также поиском.',
+      'case.food.challenge': 'Маркетплейс доставки еды с категориями ресторанов, настройкой блюд (размер, дополнения), корзиной с промежуточной суммой, доставкой и итогом, а также поиском.',
       'case.food.solution': 'Карточки ресторанов с тегами и рейтингами, модальное окно блюда с выбором размера и дополнений и пересчётом цены в реальном времени, выдвижная корзина с управлением количеством и клавиатурные сокращения (/ для поиска, Escape для закрытия).',
       'case.food.features.0': 'Карточки ресторанов с тегами, рейтингами и временем доставки',
       'case.food.features.1': 'Модальное окно блюда с размерами и дополнениями и пересчётом цены на лету',
@@ -520,6 +520,10 @@
     }
   };
 
+  Object.assign(translations.en,{"case.single":"Full case study","case.meta.role":"Implementation","case.all":"All projects","case.nexus.trial":"Open the chat","case.nexus.role":"Chat navigation and local storage","case.nexus.result":"Rename, pin or archive a conversation and restore it later. Chat replies and subscriptions are simulated.","case.nexus.shot2":"Workspace overview with local activity","case.nexus.shot3":"Chat history, search and archive","case.velocity.trial":"Compare cars","case.velocity.role":"Inventory filters and comparison logic","case.velocity.result":"Compare up to three models, explore their photos and calculate a monthly payment at a fixed rate. Enquiries stay on this device.","case.velocity.shot2":"Vehicle catalogue and filters","case.velocity.shot3":"Side-by-side comparison","case.travel.trial":"Plan a trip","case.travel.role":"Trip calendar and cost calculation","case.travel.result":"Explore four destinations on a map. The planner separates sample prices for selected dates from general destination estimates.","case.travel.shot2":"Map and destination guides","case.travel.shot3":"Trip calendar and estimated budget","case.cyber.trial":"Explore the markets","case.cyber.role":"Portfolio calculations and transaction history","case.cyber.result":"Simulated trades update fractional holdings, asset allocation and account history. The journal can be filtered and exported to CSV.","case.cyber.shot2":"Practice order screen","case.cyber.shot3":"Transaction history and filters","case.food.trial":"Browse restaurants","case.food.role":"Menu search and checkout flow","case.food.result":"Customise a dish, use TASTE10 for 10% off food, then follow or repeat a simulated order. No real delivery or payment takes place.","case.food.shot2":"Restaurant catalogue","case.food.shot3":"Coffee size and extras"});
+  Object.assign(translations.ru,{"case.single":"Кейс целиком","case.meta.role":"Реализация","case.all":"Все проекты","case.nexus.trial":"Открыть чат","case.nexus.role":"Навигация по чатам и хранение данных","case.nexus.result":"Диалог можно переименовать, закрепить, отправить в архив и вернуть. Ответы чата и подписки имитируются.","case.nexus.shot2":"Обзор активности на устройстве","case.nexus.shot3":"История чатов, поиск и архив","case.velocity.trial":"Сравнить автомобили","case.velocity.role":"Фильтры каталога и логика сравнения","case.velocity.result":"Можно сравнить до трёх моделей, открыть фотографии и рассчитать платёж по фиксированной ставке. Запросы хранятся на устройстве.","case.velocity.shot2":"Каталог и фильтры","case.velocity.shot3":"Сравнение характеристик","case.travel.trial":"Спланировать поездку","case.travel.role":"Календарь поездки и расчёт расходов","case.travel.result":"На карте доступны четыре направления. В календаре стоимость выбранных услуг и ориентировочный бюджет направления показаны отдельно.","case.travel.shot2":"Карта и гиды по направлениям","case.travel.shot3":"Календарь и расчёт бюджета","case.cyber.trial":"Открыть рынки","case.cyber.role":"Расчёты портфеля и журнал операций","case.cyber.result":"Учебные сделки обновляют дробные позиции, структуру портфеля и историю счёта. Журнал можно фильтровать и выгружать в CSV.","case.cyber.shot2":"Учебная заявка","case.cyber.shot3":"История операций и фильтры","case.food.trial":"Выбрать ресторан","case.food.role":"Поиск по меню и оформление заказа","case.food.result":"Выберите добавки, примените TASTE10 для скидки 10% на блюда и проследите за статусом демо-заказа. Его можно повторить. Оплата и доставка имитируются.","case.food.shot2":"Каталог ресторанов","case.food.shot3":"Объём и добавки для кофе"});
+  Object.assign(translations.en,{"case.nexus.hint":"Start a conversation, then rename or archive it.","case.velocity.hint":"Choose two listings and compare the highlighted specifications.","case.travel.hint":"Select Kyoto on the map, then search for a hotel and add it to your budget.","case.cyber.hint":"Buy half a share in the simulator and check the journal.","case.food.hint":"Search for a flat white, choose your milk and try TASTE10."});
+  Object.assign(translations.ru,{"case.nexus.hint":"Начните диалог, затем переименуйте его или отправьте в архив.","case.velocity.hint":"Выберите два автомобиля и сравните выделенные характеристики.","case.travel.hint":"Выберите Киото на карте, найдите отель и добавьте его в бюджет.","case.cyber.hint":"Купите половину акции в симуляторе и проверьте запись в журнале.","case.food.hint":"Найдите флэт уайт, выберите молоко и примените промокод TASTE10."});
   const LANG_KEY = 'ng-lang';
   const THEME_KEY = 'ng-theme';
   const PAGE_RAW = document.body.getAttribute('data-page');
@@ -778,6 +782,9 @@
       });
     }
 
+    const single=document.body.dataset.single;
+    if(single){dict['case.meta.title']=document.querySelector('h1').textContent+' · Neon Ghost';dict['case.meta.desc']=dict['case.'+single+'.result']}
+    document.querySelectorAll('.try-case,.demo-link').forEach(a=>{const u=new URL(a.href);u.searchParams.set('lang',currentLang);a.href=u.href});
     const titleKey = PAGE === 'projects' ? 'case.meta.title' : PAGE === '404' ? 'notfound.meta.title' : 'meta.title';
     const descKey = PAGE === 'projects' ? 'case.meta.desc' : PAGE === '404' ? 'notfound.meta.desc' : 'meta.desc';
     if (dict[titleKey]) {
