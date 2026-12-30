@@ -2599,3 +2599,13 @@ html:has(.lightbox[open]){overflow: hidden;}
   .hero{padding-bottom: 28px;}
   .hero-bottom{position: static; order: 10; margin-top: 24px;}
 }
+
+/* Mobile screenshots and screen previews */
+.case-mobile-shot .shot-frame{display:flex;justify-content:center;background:rgba(100,110,140,.09)}
+.case-mobile-shot .screenshot-trigger{width:min(100%,220px)}
+.case-mobile-shot .shot-frame img{height:auto;aspect-ratio:390/844;object-fit:contain}
+.case-video{margin:20px 0;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.case-video summary{cursor:pointer;font-weight:600}
+.case-video video{display:block;width:100%;max-height:65vh;margin-top:14px;border-radius:10px;background:#111}
+.case-next{display:inline-flex;margin-top:18px;color:var(--accent,#9276ff);font-weight:600;text-decoration:none}
+.case-next:hover{text-decoration:underline}
