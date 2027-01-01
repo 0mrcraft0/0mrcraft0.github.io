@@ -53,7 +53,7 @@ The form is honest by design — it never claims a message was sent unless it re
 - **Remote mode (current setup)**: the form's `data-endpoint` in `index.html` points to the Formspree form `https://formspree.io/f/mpprbwpo`. After client-side validation the form submits via `fetch` with `Accept: application/json`, shows a success notice only when the endpoint responds with a successful HTTP status, and shows an error notice with direct contacts (email, Telegram, anonymous bot) otherwise. The submission includes a hidden `_subject` line and a hidden `_gotcha` honeypot field for spam protection. The note under the button reads "Messages are sent through Formspree and go straight to my inbox — nothing is stored on this site."
 - **Fallback mode**: if `data-endpoint` is empty or not a real `https://` URL, the form opens the visitor's mail app with a prefilled message to `titanik11990@gmail.com` and shows an explanatory notice. Nothing is stored or sent by the site itself in that mode.
 
-Direct contact channels are always available: email, Telegram (`https://t.me/choto_schemto0`), and an anonymous option through the Telegram bot (`https://t.me/Anonroll_bot?start=1500866593`) as a "Message anonymously" button in the contact section. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
+Direct contact channels are always available: email, Telegram (`https://t.me/choto_schemtoO`), and an anonymous option through the Telegram bot (`https://t.me/Anonroll_bot?start=1500866593`) as a "Message anonymously" button in the contact section. The copy button uses the Clipboard API on HTTPS, with a manual-copy message if permission is unavailable.
 
 ## Accessibility
 

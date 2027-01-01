@@ -5,7 +5,7 @@
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const htmlEl = document.documentElement;
   const EMAIL = 'titanik11990@gmail.com';
-  const TELEGRAM_URL = 'https://t.me/choto_schemto0';
+  const TELEGRAM_URL = 'https://t.me/choto_schemtoO';
   const ANON_BOT_URL = 'https://t.me/Anonroll_bot?start=1500866593';
 
   // ---------- Translations ----------
